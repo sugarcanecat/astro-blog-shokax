@@ -1,7 +1,7 @@
 import { defineConfig } from "./toolkit/themeConfig";
 
 export default defineConfig({
-  "siteName": "ShokaX",
+  "siteName": "Sugarcane",
   "locale": "zh-CN",
   "analytics": {
     "googleAnalytics": {
@@ -97,8 +97,8 @@ export default defineConfig({
     }
   ],
   "brand": {
-    "title": "ShokaX",
-    "subtitle": "A modern blog theme",
+    "title": "Sugarcane",
+    "subtitle": "甘蔗",
     "logo": "🐭"
   },
   "cover": {
@@ -113,8 +113,8 @@ export default defineConfig({
     "nextGradientCover": false
   },
   "sidebar": {
-    "author": "Your Name",
-    "description": "A brief introduction",
+    "author": "甘蔗",
+    "description": "Anime Lover · Tech Enthusiast",
     "social": {},
     "menu": []
   },
@@ -180,7 +180,7 @@ export default defineConfig({
   },
   "visibilityTitle": {
     "enable": true,
-    "leaveTitle": "👀 你先忙，我等你回来~",
+    "leaveTitle": "👀我等你回来~",
     "returnTitle": "🎉 欢迎回来！",
     "restoreDelay": 3000
   },
