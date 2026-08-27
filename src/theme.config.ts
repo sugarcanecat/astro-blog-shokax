@@ -99,7 +99,7 @@ export default defineConfig({
   "brand": {
     "title": "Sugarcane",
     "subtitle": "甘蔗",
-    "logo": "🐭"
+    "logo": "🐭🐭"
   },
   "cover": {
     "enable": true,
