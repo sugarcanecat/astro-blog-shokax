@@ -1,7 +1,7 @@
 # Hexo ShokaX -> Astro ShokaX
 # Sources: the 16 legacy article URLs published in https://www.sugarcanecat.cn/rss.xml
 # Destinations: the actual generated Astro post routes (ASCII is lowercased and punctuation is slugified).
-# Cloudflare Workers Static Assets / Pages parses this file before serving assets.
+# Cloudflare Pages parses this file before serving assets.
 /2024/12/01/%E7%BA%BF%E4%B8%8A%E8%B5%9B/%E7%AC%AC%E4%B8%80%E5%B1%8AWuCup/ /posts/%E7%BA%BF%E4%B8%8A%E8%B5%9B/%E7%AC%AC%E4%B8%80%E5%B1%8Awucup/ 301
 /2024/11/23/%E7%BA%BF%E4%B8%8A%E8%B5%9B/%E6%B7%B1%E8%82%B2%E6%9D%AF2024/ /posts/%E7%BA%BF%E4%B8%8A%E8%B5%9B/%E6%B7%B1%E8%82%B2%E6%9D%AF2024/ 301
 /2024/11/18/hgame%E6%AF%94%E8%B5%9B/hgame2024-week2/ /posts/hgame%E6%AF%94%E8%B5%9B/hgame2024-week2/ 301

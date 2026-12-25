@@ -1,12 +1,12 @@
 #!/usr/bin/env node
 /**
- * 多平台部署配置生成器（vercel.json / netlify.toml / edgeone.json / wrangler.toml / public/_headers）
+ * 多平台部署配置生成器（vercel.json / netlify.toml / edgeone.json / public/_headers）
  *
  * 本脚本是本仓库部署配置的【唯一事实来源】：
  * - 安全头与缓存规则在此集中定义，各平台文件均由脚本生成，避免手工维护漂移。
  * - 平台差异（格式）封装在下方各生成函数中，策略层（header/cache）平台间一致。
- * - Cloudflare 走 Workers Static Assets（纯静态，无 adapter/无 SSR）：wrangler.toml
- *   声明 assets 目录，public/_headers 承载安全头与缓存规则（构建时由 Astro 拷入 dist）。
+ * - Cloudflare Pages 为当前生产托管：直接发布 Git 构建产物 dist；public/_headers 承载安全头与缓存规则，
+ *   public/_redirects 承载旧链接迁移规则（构建时由 Astro 拷入 dist）。
  *
  * 用法：
  *   node scripts/generate-deploy-configs.mjs           # 写入全部平台配置文件
@@ -84,19 +84,6 @@ function generateEdgeOne() {
   };
 }
 
-// Cloudflare Workers Static Assets — 纯静态托管（同 nyx-player-solid 模式）
-function generateWrangler() {
-  return `name = "astro-blog-shokax"
-compatibility_date = "2026-08-22"
-
-# Workers Static Assets — 纯静态（无 SSR / 无 adapter），Astro 构建产物
-# 配合 pnpm-workspace.yaml 的 allowBuilds.workerd（否则 pnpm 11 拒绝下载 workerd 二进制）
-[assets]
-directory = "dist"
-not_found_handling = "404-page"
-`;
-}
-
 // Cloudflare _headers（放 public/，构建时拷入 dist/）：首条匹配优先，/_astro/* 必须在 /* 前
 function generateHeaders() {
   return `/_astro/*
@@ -113,7 +100,6 @@ const TARGETS = [
   { file: "vercel.json", content: `${JSON.stringify(generateVercel(), null, 2)}\n` },
   { file: "netlify.toml", content: generateNetlify() },
   { file: "edgeone.json", content: `${JSON.stringify(generateEdgeOne(), null, 2)}\n` },
-  { file: "wrangler.toml", content: generateWrangler() },
   { file: join("public", "_headers"), content: generateHeaders() },
 ];
 
