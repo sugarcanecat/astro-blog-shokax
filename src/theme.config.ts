@@ -3,15 +3,6 @@ import { defineConfig } from "./toolkit/themeConfig";
 export default defineConfig({
   siteName: "Sugarcane",
   locale: "zh-CN",
-  analytics: {
-    googleAnalytics: {
-      measurementId: "",
-    },
-    umami: {
-      websiteId: "",
-      scriptUrl: "",
-    },
-  },
   nav: [
     {
       dropbox: { enable: true, items: [] },
@@ -126,33 +117,8 @@ export default defineConfig({
     recentComments: true,
     recentCommentsLimit: 10,
   },
-  comments: {
-    enable: false,
-    waline: {
-      serverURL: "",
-      lang: "zh-CN",
-    },
-  },
-  hyc: {
-    enable: false,
-    aiSummary: {
-      enable: false,
-    },
-    aiRecommend: {
-      enable: false,
-    },
-  },
   diagnostics: {
     suppressFsWatcherMaxListenersWarning: true,
-  },
-  nyxPlayer: {
-    enable: false,
-  },
-  visibilityTitle: {
-    enable: true,
-    leaveTitle: "👀我等你回来~",
-    returnTitle: "🎉 欢迎回来！",
-    restoreDelay: 3000,
   },
   home: {
     // 旧站首页只精选有封面图的六个分类；网络安全仍在全部分类页中。

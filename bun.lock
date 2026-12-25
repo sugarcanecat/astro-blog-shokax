@@ -11,19 +11,30 @@
         "@astrojs/sitemap": "3.7.3",
         "@astrojs/solid-js": "^7.0.2",
         "@ctrl/tinycolor": "^4.2.0",
+        "@hyacine/contract": "^0.1.1",
+        "@hyacine/plugin-ai-content": "^0.1.0",
+        "@hyacine/plugin-analytics": "^0.1.0",
+        "@hyacine/plugin-article-age-warning": "^0.2.1",
+        "@hyacine/plugin-article-statistics": "^0.1.1",
+        "@hyacine/plugin-astro": "^0.2.2",
+        "@hyacine/plugin-core": "^0.2.0",
+        "@hyacine/plugin-mouse-firework": "^0.2.0",
+        "@hyacine/plugin-nyx-player": "^0.1.0",
+        "@hyacine/plugin-site-uptime": "^0.2.1",
+        "@hyacine/plugin-vercount": "^0.2.0",
+        "@hyacine/plugin-visibility-title": "^0.1.0",
+        "@hyacine/plugin-waline-comments": "^0.1.0",
+        "@hyacine/sdk": "^0.1.1",
         "@pagefind/component-ui": "^1.5.2",
         "@unocss/astro": "^66.7.4",
         "@vtbag/element-crossing": "^1.1.0",
         "@waline/client": "^3.15.2",
         "astro": "7.2.4",
         "cn-font-split": "^7.4.3",
-        "echarts": "^6.1.0",
         "es-toolkit": "^1.49.0",
         "i18next": "^26.3.4",
         "katex": "^0.17.0",
-        "mouse-firework": "^0.3.0",
         "node-emoji": "^2.2.0",
-        "nyx-player-solid": "0.1.5",
         "pagefind": "^1.5.2",
         "satteri": "^0.9.4",
         "solid-js": "^1.9.15",
@@ -33,6 +44,7 @@
       "devDependencies": {
         "@astrojs/check": "0.9.9",
         "@astrojs/ts-plugin": "1.10.10",
+        "@hyacine/cli": "^0.1.1",
         "@iconify-json/ri": "^1.2.10",
         "@lhci/cli": "^0.15.1",
         "@playwright/test": "^1.61.1",
@@ -62,6 +74,10 @@
       },
     },
   },
+  "trustedDependencies": [
+    "cn-font-split",
+    "koffi",
+  ],
   "overrides": {
     "deepmerge-ts@7.1.5": {
       ".": "8.0.2",
@@ -298,6 +314,36 @@
 
     "@formatjs/intl-localematcher": ["@formatjs/intl-localematcher@0.4.2", "http://registry.npm.taobao.org/@formatjs/intl-localematcher/-/intl-localematcher-0.4.2.tgz", { "dependencies": { "tslib": "2.8.1" } }, "sha512-BGdtJFmaNJy5An/Zan4OId/yR9Ih1OojFjcduX/xOvq798OgWSyDtd6Qd5jqJXwJs1ipe4Fxu9+cshic5Ox2tA=="],
 
+    "@hyacine/cli": ["@hyacine/cli@0.1.1", "", { "dependencies": { "@hyacine/contract": "0.1.1", "commander": "^15.0.0", "gray-matter": "^4.0.3", "jiti": "^2.7.0", "tar": "^7.5.22", "yaml": "^2.9.0", "zod": "^4.4.3" }, "bin": { "hyc": "./dist/index.js" } }, "sha512-lFatO5TTudxkwzud/1Nf3N13ONIv0V+zrO3hNPen0ACUCHKWFx9OPmkegCDkD83gJahgcL5Ly/4swTLhuT5eRQ=="],
+
+    "@hyacine/contract": ["@hyacine/contract@0.1.1", "", { "dependencies": { "pinyin-pro": "^3.29.3", "zod": "^4.4.3" } }, "sha512-BGTX9sMZ6ENrRPwYRMFnLF6kwfNOdHxf0K7otaB5ZDGOq6McUr1cFcC4BjP+PobxGQDNRHujBY5589O6BK74yQ=="],
+
+    "@hyacine/plugin-ai-content": ["@hyacine/plugin-ai-content@0.1.0", "", { "dependencies": { "@hyacine/contract": "0.1.1", "@hyacine/plugin-core": "0.2.0", "@hyacine/sdk": "0.1.1" } }, "sha512-oY2eGEOQ6XWIlw8ErZmSHQicp+yE0DKtrl8dY7yjGIQ+Oez46KwZgnaKEJKi4QcMZ5zu+IAznvz9NN5Q03Izyw=="],
+
+    "@hyacine/plugin-analytics": ["@hyacine/plugin-analytics@0.1.0", "", { "dependencies": { "@hyacine/contract": "0.1.1", "@hyacine/plugin-core": "0.2.0" } }, "sha512-AxJxq/HFq9erKO9qWwESAg4z7OJMmdb7xSwkHikoWCOzPm9dJMHCEUC6VdVvi3BDecM9fNOXm5z1j24TtS1Kkg=="],
+
+    "@hyacine/plugin-article-age-warning": ["@hyacine/plugin-article-age-warning@0.2.1", "", { "dependencies": { "@hyacine/contract": "0.1.1", "@hyacine/plugin-core": "0.2.0" } }, "sha512-bQWmLiOMgumAOhUjEK+m2VkbPUcyhKxAjUKP8NyInzizhuaJE8uEyvov6JMmUtTx19r6DdXiDrJTQAL1MF/JPQ=="],
+
+    "@hyacine/plugin-article-statistics": ["@hyacine/plugin-article-statistics@0.1.1", "", { "dependencies": { "@hyacine/contract": "0.1.1", "@hyacine/plugin-core": "0.2.0", "echarts": "^6.1.0", "solid-js": "^1.9.0" } }, "sha512-dN91hmXfSm0gILN0gJGaJN2GJG7ShM9CSIx13SwNop6tRTtjxPwioPAuRUfF9Qg6XMQFEKLG3Tn3D3y+YffAmA=="],
+
+    "@hyacine/plugin-astro": ["@hyacine/plugin-astro@0.2.2", "", { "dependencies": { "@astrojs/compiler": "^3.0.1", "@hyacine/contract": "0.1.1", "@hyacine/plugin-core": "0.2.0", "es-toolkit": "^1.39.0", "jiti": "^2.4.2", "magic-string": "^0.30.17" }, "peerDependencies": { "astro": ">=5.0.0", "vite": ">=5.0.0" }, "optionalPeers": ["astro", "vite"] }, "sha512-YnuRkvFuvbqSUuqz+epitV/Lum2O4niNFTdxqj+jeusUu8YFjgeZOSGnDaW0VpS3JlLU8uQrT73dfzujd1zLIQ=="],
+
+    "@hyacine/plugin-core": ["@hyacine/plugin-core@0.2.0", "", { "dependencies": { "@hyacine/contract": "0.1.1", "es-toolkit": "^1.39.0", "zod": "^4.4.3" } }, "sha512-ikwScr23yme8mFC/yr+pbz20y5aIy4GvnmoiuCZDWBLMz/bdwx3Lj1dN3etBw7sQe/ur4bWO7lq/BEpnHoO8hg=="],
+
+    "@hyacine/plugin-mouse-firework": ["@hyacine/plugin-mouse-firework@0.2.0", "", { "dependencies": { "@hyacine/contract": "0.1.1", "@hyacine/plugin-core": "0.2.0" } }, "sha512-GVPETwY7pXm6fDQcFtvR+m9cfa223YKNt1taMJIQ1/ZXH/adqsGYk4UrmsZZh3ke+b2imKCSaxvWqAq0vI+xMg=="],
+
+    "@hyacine/plugin-nyx-player": ["@hyacine/plugin-nyx-player@0.1.2", "", { "dependencies": { "@hyacine/contract": "0.1.1", "@hyacine/plugin-core": "0.2.0", "nyx-player-solid": "^0.1.7", "solid-js": "^1.9.0" } }, "sha512-iaBoCe//a1aLDZJca1e+A75gOoufCy9UMRlTAPi7laxPb68VWETDNkBmMNRekNYVXPfHl1NSKC5IKfpn59w9qA=="],
+
+    "@hyacine/plugin-site-uptime": ["@hyacine/plugin-site-uptime@0.2.1", "", { "dependencies": { "@hyacine/contract": "0.1.1", "@hyacine/plugin-core": "0.2.0" } }, "sha512-nbk9cRqEbpZXzvuhSRo4/9v7nHyJFdJHvmzwBJf52xvtADWUQALR/a4d5kIIVt0eN5i2FhJUpuBNsc2SVQEilQ=="],
+
+    "@hyacine/plugin-vercount": ["@hyacine/plugin-vercount@0.2.0", "", { "dependencies": { "@hyacine/contract": "0.1.1", "@hyacine/plugin-core": "0.2.0" } }, "sha512-SDtu4wLEeJ9SUVGV2ofqBCzrj7rdUfEaqad89ZYdhr5uJZnt+tIcL4vWd1wcqOO+26NW18K2GSFrHzs29oTRjQ=="],
+
+    "@hyacine/plugin-visibility-title": ["@hyacine/plugin-visibility-title@0.1.0", "", { "dependencies": { "@hyacine/contract": "0.1.1", "@hyacine/plugin-core": "0.2.0" } }, "sha512-BTd7DDUT+dIJWuozj346M8MqB5Wa2XokF8p+7UPaJJkKoAZgvYZ5yaDyr13zVHm+oE3B912hiOKxCBBFErNV9g=="],
+
+    "@hyacine/plugin-waline-comments": ["@hyacine/plugin-waline-comments@0.1.0", "", { "dependencies": { "@hyacine/contract": "0.1.1", "@hyacine/plugin-core": "0.2.0", "@waline/client": "^3.15.2" } }, "sha512-onZZSAi+xt25PkYEf9GHzHH3Bzdpv/9s9zcve/8OoddESTM7+3VT/slZ7dJ69heEh0WshoyCIoPsDmUQH0fLNw=="],
+
+    "@hyacine/sdk": ["@hyacine/sdk@0.1.1", "", { "dependencies": { "@hyacine/contract": "0.1.1", "gray-matter": "^4.0.3", "zod": "^4.4.3" }, "peerDependencies": { "astro": ">=5.0.0" }, "optionalPeers": ["astro"] }, "sha512-dCak1AfVa2qJy/GskJrAY3WMGev8CQwnXxkkEX6i/mvm0t9bwvrgu+zZEjddNcQGuox5VgiUd/KLxCXvNsS0MA=="],
+
     "@iconify-json/ri": ["@iconify-json/ri@1.2.10", "http://registry.npm.taobao.org/@iconify-json/ri/-/ri-1.2.10.tgz", { "dependencies": { "@iconify/types": "2.0.0" } }, "sha512-WWMhoncVVM+Xmu9T5fgu2lhYRrKTEWhKk3Com0KiM111EeEsRLiASjpsFKnC/SrB6covhUp95r2mH8tGxhgd5Q=="],
 
     "@iconify/types": ["@iconify/types@2.0.0", "http://registry.npm.taobao.org/@iconify/types/-/types-2.0.0.tgz", {}, "sha512-+wluvCrRhXrhyOmRDJ3q8mux9JkKy5SJ/v8ol2tu4FVjyYvtEzkc/3pK15ET6RKg4b4w4BmTk1+gsCUhf21Ykg=="],
@@ -359,6 +405,8 @@
     "@img/sharp-win32-x64": ["@img/sharp-win32-x64@0.35.3", "http://registry.npm.taobao.org/@img/sharp-win32-x64/-/sharp-win32-x64-0.35.3.tgz", { "os": "win32", "cpu": "x64" }, "sha512-D4y1vNeZrIIJCN+uHaWVtH86B+aCrdMYYjicy9pXHvbGZeGYLLSd3wdVuC37FxVXlU1ARsk84eKWfWMXGYEqvA=="],
 
     "@isaacs/cliui": ["@isaacs/cliui@9.0.0", "http://registry.npm.taobao.org/@isaacs/cliui/-/cliui-9.0.0.tgz", {}, "sha512-AokJm4tuBHillT+FpMtxQ60n8ObyXBatq7jD2/JA9dxbDDokKQm8KMht5ibGzLVU9IJDIKK4TPKgMHEYMn3lMg=="],
+
+    "@isaacs/fs-minipass": ["@isaacs/fs-minipass@4.0.1", "", { "dependencies": { "minipass": "^7.0.4" } }, "sha512-wgm9Ehl2jpeqP3zw/7mo3kRHFp5MEDhqAdwy1fTGkHAwnkGOVsgpvQhL8B5n1qlb01jV3n/bI0ZfZp5lWA1k4w=="],
 
     "@jest/types": ["@jest/types@27.0.2", "http://registry.npm.taobao.org/@jest/types/-/types-27.0.2.tgz", { "dependencies": { "@types/istanbul-lib-coverage": "2.0.6", "@types/istanbul-reports": "3.0.4", "@types/node": "26.2.0", "@types/yargs": "16.0.11", "chalk": "4.1.2" } }, "sha512-XpjCtJ/99HB4PmyJ2vgmN7vT+JLP7RW1FBT9RgnMFS4Dt7cvIyBee8O3/j98aUZ34ZpenPZFqmaaObWSeL65dg=="],
 
@@ -622,8 +670,6 @@
 
     "@standard-schema/spec": ["@standard-schema/spec@1.1.0", "http://registry.npm.taobao.org/@standard-schema/spec/-/spec-1.1.0.tgz", {}, "sha512-l2aFy5jALhniG5HgqrD6jXLi/rUWrKvqN/qJx6yoJsgKhblVd+iqqU4RCXavm/jPityDo5TCvKMnpjKnOriy0w=="],
 
-    "@sveltejs/acorn-typescript": ["@sveltejs/acorn-typescript@1.0.13", "http://registry.npm.taobao.org/@sveltejs/acorn-typescript/-/acorn-typescript-1.0.13.tgz", { "peerDependencies": { "acorn": "^8.9.0" } }, "sha512-wgKggnhZVL9Bfx1OaKKTrYY9BFRk6C8UAkQNUcIv1+llzYrIqy+RZm5HPKzn0NpEBvTVhTqB4kQyllZywsRBRQ=="],
-
     "@swc/helpers": ["@swc/helpers@0.5.23", "http://registry.npm.taobao.org/@swc/helpers/-/helpers-0.5.23.tgz", { "dependencies": { "tslib": "2.8.1" } }, "sha512-5lSsMOTXURePglDfvuAQUqkGek9Hg2kksOYay2m0+XR++b2NWYL/4sWyuvVBIs8oKnJaxkdi9whaL/sqN13afw=="],
 
     "@testing-library/dom": ["@testing-library/dom@10.4.1", "http://registry.npm.taobao.org/@testing-library/dom/-/dom-10.4.1.tgz", { "dependencies": { "@babel/code-frame": "7.29.7", "@babel/runtime": "7.29.7", "@types/aria-query": "5.0.4", "aria-query": "5.3.0", "dom-accessibility-api": "0.5.16", "lz-string": "1.5.0", "picocolors": "1.1.1", "pretty-format": "27.0.2" } }, "sha512-o4PXJQidqJl82ckFaXUeoAW+XysPLauYI43Abki5hABd853iMhitooc6znOnczgbTYmEP6U6/y1ZyKAIsvMKGg=="],
@@ -671,8 +717,6 @@
     "@types/node": ["@types/node@26.2.0", "http://registry.npm.taobao.org/@types/node/-/node-26.2.0.tgz", { "dependencies": { "undici-types": "8.3.0" } }, "sha512-5IviulTZeRNp2vAJ514cc/HUlY5nZ9fCbq9DMyC52BrhFZACo3nI0R7qBxhQmo/d27NFe96ur/b7Wwxklda+kg=="],
 
     "@types/sax": ["@types/sax@1.2.7", "http://registry.npm.taobao.org/@types/sax/-/sax-1.2.7.tgz", { "dependencies": { "@types/node": "24.13.3" } }, "sha512-rO73L89PJxeYM3s3pPPjiPgVVcymqU490g0YO5n5By0k2Erzj6tay/4lr1CHAAU4JyOWd1rpQ8bCf6cZfHU96A=="],
-
-    "@types/trusted-types": ["@types/trusted-types@2.0.7", "http://registry.npm.taobao.org/@types/trusted-types/-/trusted-types-2.0.7.tgz", {}, "sha512-ScaPdn1dQczgbl0QFTeTOmVHFULt394XJgOQNoyVhZ6r2vLnMLJfBPd53SB52T/3G36VI1/g2MZaX0cwDuXsfw=="],
 
     "@types/unist": ["@types/unist@3.0.3", "http://registry.npm.taobao.org/@types/unist/-/unist-3.0.3.tgz", {}, "sha512-ko/gIFJRv177XgZsZcBwnqJN5x/Gien8qNOn0D5bQU/zAzVf9Zt3BlcUiLqhV9y4ARk0GbT3tnUiPNgnTXzc/Q=="],
 
@@ -930,6 +974,8 @@
 
     "chokidar": ["chokidar@4.0.3", "http://registry.npm.taobao.org/chokidar/-/chokidar-4.0.3.tgz", { "dependencies": { "readdirp": "4.0.1" } }, "sha512-Qgzu8kfBvo+cA4962jnP1KkS6Dop5NS6g7R5LFYJr4b8Ub94PPQXUksCw9PvXoeXPRRddRNC5C1JQUR2SMGtnA=="],
 
+    "chownr": ["chownr@3.0.0", "", {}, "sha512-+IxzY9BZOQd/XuYPRmrvEVjF/nqj5kgT4kEq7VofrDoM1MxoRjEWkrCC3EtLi59TVawxTAn+orJwFQcrqEN1+g=="],
+
     "chrome-launcher": ["chrome-launcher@0.13.4", "http://registry.npm.taobao.org/chrome-launcher/-/chrome-launcher-0.13.4.tgz", { "dependencies": { "@types/node": "26.2.0", "escape-string-regexp": "1.0.5", "is-wsl": "2.2.0", "lighthouse-logger": "1.2.0", "mkdirp": "0.5.6", "rimraf": "3.0.2" } }, "sha512-nnzXiDbGKjDSK6t2I+35OAPBy5Pw/39bgkb/ZAFwMhwJbdYBp6aH+vW28ZgtjdU890Q7D+3wN/tB8N66q5Gi2A=="],
 
     "chromium-bidi": ["chromium-bidi@14.0.0", "http://registry.npm.taobao.org/chromium-bidi/-/chromium-bidi-14.0.0.tgz", { "dependencies": { "mitt": "3.0.1", "zod": "3.24.1" }, "peerDependencies": { "devtools-protocol": "*" } }, "sha512-9gYlLtS6tStdRWzrtXaTMnqcM4dudNegMXJxkR0I/CXObHalYeYcAMPrL19eroNZHtJ8DQmu1E+ZNOYu/IXMXw=="],
@@ -960,7 +1006,7 @@
 
     "comma-separated-tokens": ["comma-separated-tokens@2.0.3", "http://registry.npm.taobao.org/comma-separated-tokens/-/comma-separated-tokens-2.0.3.tgz", {}, "sha512-Fu4hJdvzeylCfQPp9SGWidpzrMs7tTrlu6Vb8XGaRGck8QSNZJJp538Wrb60Lax4fPwR64ViY468OIUTbRlGZg=="],
 
-    "commander": ["commander@11.1.0", "http://registry.npm.taobao.org/commander/-/commander-11.1.0.tgz", {}, "sha512-yPVavfyCcRhmorC7rWlkHn15b4wDVgVmBA7kV4QVBsF7kv/9TKJAbAXVTxvTnwP8HHKjRCJDClKbciiYS7p0DQ=="],
+    "commander": ["commander@15.1.0", "", {}, "sha512-cgnQ88TRrWcC7pVq46RzJVRMktu3W2RcbnoidnfBsl1bmDCBwJS/udcIZpKoCrbAYYaCqsz1yZCVIgbIaU3ddQ=="],
 
     "common-ancestor-path": ["common-ancestor-path@2.0.0", "http://registry.npm.taobao.org/common-ancestor-path/-/common-ancestor-path-2.0.0.tgz", {}, "sha512-dnN3ibLeoRf2HNC+OlCiNc5d2zxbLJXOtiZUudNFSXZrNSydxcCsSpRzXwfu7BBWCIfHPw+xTayeBvJCP/D8Ng=="],
 
@@ -1112,11 +1158,7 @@
 
     "escodegen": ["escodegen@1.14.3", "http://registry.npm.taobao.org/escodegen/-/escodegen-1.14.3.tgz", { "dependencies": { "esprima": "4.0.1", "estraverse": "4.3.0", "esutils": "2.0.3", "optionator": "0.8.3" }, "optionalDependencies": { "source-map": "0.6.1" }, "bin": { "esgenerate": "bin/esgenerate.js", "escodegen": "bin/escodegen.js" } }, "sha512-qFcX0XJkdg+PB3xjZZG/wKSuT1PnQWx57+TVSjIMmILd2yC/6ByYElPwJnslDsuWuSAp4AwJGumarAAmJch5Kw=="],
 
-    "esm-env": ["esm-env@1.2.2", "http://registry.npm.taobao.org/esm-env/-/esm-env-1.2.2.tgz", {}, "sha512-Epxrv+Nr/CaL4ZcFGPJIYLWFom+YeV1DqMLHJoEd9SYRxNbaFruBwfEX/kkHUJf55j2+TUbmDcmuilbP1TmXHA=="],
-
     "esprima": ["esprima@4.0.1", "http://registry.npm.taobao.org/esprima/-/esprima-4.0.1.tgz", { "bin": { "esparse": "./bin/esparse.js", "esvalidate": "./bin/esvalidate.js" } }, "sha512-eGuFFw7Upda+g4p+QHvnW0RyTX/SVeJBDM/gCtMARO0cLuT2HcEKnTPvhjV6aGeqrCB/sbNop0Kszm0jsaWU4A=="],
-
-    "esrap": ["esrap@2.3.5", "http://registry.npm.taobao.org/esrap/-/esrap-2.3.5.tgz", { "dependencies": { "@jridgewell/sourcemap-codec": "1.4.15" }, "peerDependencies": { "@typescript-eslint/types": "^8.2.0" }, "optionalPeers": ["@typescript-eslint/types"] }, "sha512-KciPkeZZX8srrh6xELzLR2cBaWOzgBQ4CwggO6Dh/KMlrfOcIcfyXCVy/Vvc3/OlS5gvFOd5tcxUYuaGM8o45A=="],
 
     "estraverse": ["estraverse@4.3.0", "http://registry.npm.taobao.org/estraverse/-/estraverse-4.3.0.tgz", {}, "sha512-39nnKffWz8xN1BU/2c79n9nB9HDzo0niYUqx6xyqUnyoAnQyyWpOTdZEeiCch8BBu515t4wp9ZmgVfVhn9EBpw=="],
 
@@ -1149,6 +1191,8 @@
     "express": ["express@4.22.2", "http://registry.npm.taobao.org/express/-/express-4.22.2.tgz", { "dependencies": { "accepts": "1.3.8", "array-flatten": "1.1.1", "body-parser": "1.20.6", "content-disposition": "0.5.4", "content-type": "1.0.4", "cookie": "0.7.1", "cookie-signature": "1.0.7", "debug": "2.6.9", "depd": "2.0.0", "encodeurl": "2.0.0", "escape-html": "1.0.3", "etag": "1.8.1", "finalhandler": "1.3.2", "fresh": "0.5.2", "http-errors": "2.0.1", "merge-descriptors": "1.0.3", "methods": "1.1.2", "on-finished": "2.4.1", "parseurl": "1.3.3", "path-to-regexp": "0.1.13", "proxy-addr": "2.0.7", "qs": "6.15.3", "range-parser": "1.2.1", "safe-buffer": "5.2.1", "send": "0.19.2", "serve-static": "1.16.3", "setprototypeof": "1.2.0", "statuses": "2.0.2", "type-is": "1.6.18", "utils-merge": "1.0.1", "vary": "1.1.2" } }, "sha512-IuL+Elrou2ZvCFHs18/CIzy2Nzvo25nZ1/D2eIZlz7c+QUayAcYoiM2BthCjs+EBHVpjYjcuLDAiCWgeIX3X1Q=="],
 
     "extend": ["extend@3.0.2", "http://registry.npm.taobao.org/extend/-/extend-3.0.2.tgz", {}, "sha512-fjquC59cD7CyW6urNXK0FBufkZcoiGG80wTuPujX590cB5Ttln20E2UB4S/WARVqhXffZl2LNgS+gQdPIIim/g=="],
+
+    "extend-shallow": ["extend-shallow@2.0.1", "", { "dependencies": { "is-extendable": "^0.1.0" } }, "sha512-zCnTtlxNoAiDc3gqY2aYAWFx7XWWiasuF2K8Me5WbN8otHKTUKBwjPtNpRs/rbUZm7KxWAaNj7P1a/p52GbVug=="],
 
     "external-editor": ["external-editor@3.1.0", "http://registry.npm.taobao.org/external-editor/-/external-editor-3.1.0.tgz", { "dependencies": { "chardet": "0.7.0", "iconv-lite": "0.4.24", "tmp": "0.0.33" } }, "sha512-hMQ4CX1p1izmuLYyZqLMO/qGNw10wSv9QDCPfzXfyFrOaCSSoRfqE1Kf1s5an66J5JZC62NewG+mK49jOCtQew=="],
 
@@ -1250,6 +1294,8 @@
 
     "graceful-fs": ["graceful-fs@4.2.11", "http://registry.npm.taobao.org/graceful-fs/-/graceful-fs-4.2.11.tgz", {}, "sha512-RbJ5/jmFcNNCcDV5o9eTnBLJ/HszWV0P73bc+Ff4nS/rJj+YaS6IGyiOL0VoBYX+l1Wrl3k63h/KrH+nhJ0XvQ=="],
 
+    "gray-matter": ["gray-matter@4.0.3", "", { "dependencies": { "js-yaml": "^3.13.1", "kind-of": "^6.0.2", "section-matter": "^1.0.0", "strip-bom-string": "^1.0.0" } }, "sha512-5v6yZd4JK3eMI3FqqCouswVqwugaA9r4dNZB1wwcmrD02QkV5H0y7XBQW8QwQqEaZY1pM9aqORSORhJRdNK44Q=="],
+
     "gzip-size": ["gzip-size@6.0.0", "http://registry.npm.taobao.org/gzip-size/-/gzip-size-6.0.0.tgz", { "dependencies": { "duplexer": "0.1.2" } }, "sha512-ax7ZYomf6jqPTQ4+XCpUGyXKHk5WweS+e05MBO4/y3WJ5RkmPXNKvX+bx1behVILVwr6JSQvZAku021CHPXG3Q=="],
 
     "h3": ["h3@1.15.11", "http://registry.npm.taobao.org/h3/-/h3-1.15.11.tgz", { "dependencies": { "cookie-es": "1.2.3", "crossws": "0.3.5", "defu": "6.1.7", "destr": "2.0.5", "iron-webcrypto": "1.2.1", "node-mock-http": "1.0.5", "radix3": "1.1.2", "ufo": "1.6.4", "uncrypto": "0.1.3" } }, "sha512-L3THSe2MPeBwgIZVSH5zLdBBU90TOxarvhK9d04IDY2AmVS8j2Jz2LIWtwsGOU3lu2I5jCN7FNvVfY2+XyF+mg=="],
@@ -1344,6 +1390,8 @@
 
     "is-docker": ["is-docker@2.2.1", "http://registry.npm.taobao.org/is-docker/-/is-docker-2.2.1.tgz", { "bin": { "is-docker": "cli.js" } }, "sha512-F+i2BKsFrH66iaUFc0woD8sLy8getkwTwtOBjvs56Cx4CgJDeKQeqfz8wAYiSb8JOprWhHH5p77PbmYCvvUuXQ=="],
 
+    "is-extendable": ["is-extendable@0.1.1", "", {}, "sha512-5BMULNob1vgFX6EjQw5izWDxrecWK9AM72rugNr0TFldMOi0fj6Jk+zeKIt0xGj4cEfQIJth4w3OKWOJ4f+AFw=="],
+
     "is-extglob": ["is-extglob@2.1.1", "http://registry.npm.taobao.org/is-extglob/-/is-extglob-2.1.1.tgz", {}, "sha512-SbKbANkN603Vi4jEZv49LeVJMn4yGwsbzZworEoyEiutsN3nJYdbO36zfhGJ6QEDpOZIFkDtnq5JRxmvl3jsoQ=="],
 
     "is-fullwidth-code-point": ["is-fullwidth-code-point@3.0.0", "http://registry.npm.taobao.org/is-fullwidth-code-point/-/is-fullwidth-code-point-3.0.0.tgz", {}, "sha512-zymm5+u+sCsSWyD9qNaejV3DFvhCKclKdizYaJUuHA83RLjb7nSuGnddCHGv0hk+KY7BMAlsWeK4Ueg6EV6XQg=="],
@@ -1363,8 +1411,6 @@
     "is-potential-custom-element-name": ["is-potential-custom-element-name@1.0.1", "http://registry.npm.taobao.org/is-potential-custom-element-name/-/is-potential-custom-element-name-1.0.1.tgz", {}, "sha512-bCYeRA2rVibKZd+s2625gGnGF/t7DSqDs4dP7CrLA1m7jKWz6pps0LpYLJN8Q64HtmPKJ1hrN3nzPNKFEKOUiQ=="],
 
     "is-primitive": ["is-primitive@3.0.1", "http://registry.npm.taobao.org/is-primitive/-/is-primitive-3.0.1.tgz", {}, "sha512-GljRxhWvlCNRfZyORiH77FwdFwGcMO620o37EOYC0ORWdq+WYNVqW0w2Juzew4M+L81l6/QS3t5gkkihyRqv9w=="],
-
-    "is-reference": ["is-reference@3.0.3", "http://registry.npm.taobao.org/is-reference/-/is-reference-3.0.3.tgz", { "dependencies": { "@types/estree": "1.0.9" } }, "sha512-ixkJoqQvAP88E6wLydLGGqCJsrFUnqoH6HnaczB8XmDH1oaWU+xxdptvikTgaEhtZ53Ky6YXiBuUI2WXLMCwjw=="],
 
     "is-stream": ["is-stream@4.0.1", "http://registry.npm.taobao.org/is-stream/-/is-stream-4.0.1.tgz", {}, "sha512-Dnz92NInDqYckGEUJv689RbRiTSEHCQ7wOVeALbkOz999YpqT46yMRIGtSNl2iCL1waAZSx40+h59NV/EwzV/A=="],
 
@@ -1410,6 +1456,8 @@
 
     "katex": ["katex@0.17.0", "http://registry.npm.taobao.org/katex/-/katex-0.17.0.tgz", { "dependencies": { "commander": "8.3.0" }, "bin": { "katex": "cli.js" } }, "sha512-Vdw0ATsQ9V+LuegM/BTwQqV/6cTl5lbGcIrU+BCgLxyf6bo38ybOr372tuSIxir3CN720flu1meYR6XzNMwQnw=="],
 
+    "kind-of": ["kind-of@6.0.3", "", {}, "sha512-dcS1ul+9tmeD95T+x28/ehLgd9mENa3LsvDTtzm3vyBEO7RPptvAD+t44WVXaUjTBRcrpFeFlC8WCruUR456hw=="],
+
     "kleur": ["kleur@4.1.5", "http://registry.npm.taobao.org/kleur/-/kleur-4.1.5.tgz", {}, "sha512-o+NO+8WrRiQEE4/7nwRJhN1HWpVmJm511pBHUxPLtp0BUISzlBplORYSmTclCnJvQq2tKu/sgl3xVpkc7ZWuQQ=="],
 
     "koffi": ["koffi@2.10.0", "http://registry.npm.taobao.org/koffi/-/koffi-2.10.0.tgz", {}, "sha512-TkCU8t2KE/ZcWGh87nRvqMPg0p2t+MXCz/6zAmQohf2UKyVPjGnx0suY88EeQbrP9aIMDVqgUu2j9phy/srqng=="],
@@ -1447,8 +1495,6 @@
     "lightningcss-win32-arm64-msvc": ["lightningcss-win32-arm64-msvc@1.33.0", "http://registry.npm.taobao.org/lightningcss-win32-arm64-msvc/-/lightningcss-win32-arm64-msvc-1.33.0.tgz", { "os": "win32", "cpu": "arm64" }, "sha512-1K+MPfLSFVpphzpdbfkhlWk6wBrTObBzS2T6db10PNOZgR9GoVsAWzwNyuhUYYbTp23j+4RrncfujZ4uAzXvwA=="],
 
     "lightningcss-win32-x64-msvc": ["lightningcss-win32-x64-msvc@1.33.0", "http://registry.npm.taobao.org/lightningcss-win32-x64-msvc/-/lightningcss-win32-x64-msvc-1.33.0.tgz", { "os": "win32", "cpu": "x64" }, "sha512-OlEICDx/Xl0FqSp4bry8zFnCvGpig3Gl4gCquvYwHuqJKEC1+n9NgDniFvqHGmMv1ZkqDJrDqKKSykTDX+ehuA=="],
-
-    "locate-character": ["locate-character@3.0.0", "http://registry.npm.taobao.org/locate-character/-/locate-character-3.0.0.tgz", {}, "sha512-SW13ws7BjaeJ6p7Q6CO2nchbYEc3X3J6WrmTTDto7yMPqVSZTUyY5Tjbid+Ab8gLnATtygYtiDIJGQRRn2ZOiA=="],
 
     "locate-path": ["locate-path@5.0.0", "http://registry.npm.taobao.org/locate-path/-/locate-path-5.0.0.tgz", { "dependencies": { "p-locate": "4.1.0" } }, "sha512-t7hw9pI+WvuwNJXwk5zVHpyhIqzg2qTlklJOf0mVxGSbe3Fp2VieZcduNYjaLDoy6p9uGpQEGWG87WpMKlNq8g=="],
 
@@ -1620,13 +1666,13 @@
 
     "minipass": ["minipass@7.1.3", "http://registry.npm.taobao.org/minipass/-/minipass-7.1.3.tgz", {}, "sha512-tEBHqDnIoM/1rXME1zgka9g6Q2lcoCkxHLuc7ODJ5BxbP5d4c2Z5cGgtXAku59200Cx7diuHTOYfSBD8n6mm8A=="],
 
+    "minizlib": ["minizlib@3.1.0", "", { "dependencies": { "minipass": "^7.1.2" } }, "sha512-KZxYo1BUkWD2TVFLr0MQoM8vUUigWD3LlD83a/75BqC+4qE0Hb1Vo5v1FgcfaNXvfXzr+5EhQ6ing/CaBijTlw=="],
+
     "mitt": ["mitt@3.0.1", "http://registry.npm.taobao.org/mitt/-/mitt-3.0.1.tgz", {}, "sha512-vKivATfr97l2/QBCYAkXYDbrIWPM2IIKEl7YPhjCvKlG3kE2gm+uBo6nEXK3M5/Ffh/FLpKExzOQ3JJoJGFKBw=="],
 
     "mkdirp": ["mkdirp@0.5.6", "http://registry.npm.taobao.org/mkdirp/-/mkdirp-0.5.6.tgz", { "dependencies": { "minimist": "1.2.8" }, "bin": { "mkdirp": "bin/cmd.js" } }, "sha512-FP+p8RB8OWpF3YZBCrP5gtADmtXApB5AMLn+vdyA+PyxCjrCs00mjyUozssO33cwDeT3wNGdLxJ5M//YqtHAJw=="],
 
     "mlly": ["mlly@1.8.2", "http://registry.npm.taobao.org/mlly/-/mlly-1.8.2.tgz", { "dependencies": { "acorn": "8.18.0", "pathe": "2.0.3", "pkg-types": "1.3.1", "ufo": "1.6.4" } }, "sha512-d+ObxMQFmbt10sretNDytwt85VrbkhhUA/JBGm1MPaWJ65Cl4wOgLaB1NYvJSZ0Ef03MMEU/0xpPMXUIQ29UfA=="],
-
-    "mouse-firework": ["mouse-firework@0.3.0", "http://registry.npm.taobao.org/mouse-firework/-/mouse-firework-0.3.0.tgz", {}, "sha512-jlXC4m1QXDceFRKrTkRc84SmJANITEW2c8WeacKmSgIA5rJ1mz6tPZW2Kildd8AdiPsWdpnLIUcpiN1P6dIimg=="],
 
     "mrmime": ["mrmime@2.0.1", "http://registry.npm.taobao.org/mrmime/-/mrmime-2.0.1.tgz", {}, "sha512-Y3wQdFg2Va6etvQ5I82yUhGdsKrcYox6p7FfL1LbK2J4V01F9TGlepTIhnK24t7koZibmg82KGglhA1XK5IsLQ=="],
 
@@ -1662,7 +1708,7 @@
 
     "nth-check": ["nth-check@2.0.1", "http://registry.npm.taobao.org/nth-check/-/nth-check-2.0.1.tgz", { "dependencies": { "boolbase": "1.0.0" } }, "sha512-it1vE95zF6dTT9lBsYbxvqh0Soy4SPowchj0UBGj/V6cTPnXXtQOPUbhZ6CmGzAD/rW22LQK6E96pcdJXk4A4w=="],
 
-    "nyx-player-solid": ["nyx-player-solid@0.1.5", "http://registry.npm.taobao.org/nyx-player-solid/-/nyx-player-solid-0.1.5.tgz", { "dependencies": { "solid-element": "1.9.2", "solid-js": "1.9.15", "solid-transition-group": "0.3.0" } }, "sha512-lw+6lyetr1gzsdeMBTsXTIv2ELTEGvp7CeYAN783Xaf/xm4tPRwI192quKq7xreLqc3GiKJqZ4yfM7amKVXxNg=="],
+    "nyx-player-solid": ["nyx-player-solid@0.1.7", "", { "dependencies": { "solid-element": "^1.9.2", "solid-js": "^1.9.15", "solid-transition-group": "^0.3.0" } }, "sha512-vNzDym/jV/q4c1x00ZcHRDZIja0+tCf/0rZQbMY0huOgqnUPfhihnmfchKlXx34NVAQdRbMwWc0rq6EL9HA8Dg=="],
 
     "object-inspect": ["object-inspect@1.13.4", "http://registry.npm.taobao.org/object-inspect/-/object-inspect-1.13.4.tgz", {}, "sha512-W67iLl4J2EXEGTbfeHCffrjDfitvLANg0UlX3wFUUSTx92KXRFegMHUVgSqE+wvhAbi4WqjGg9czysTV2Epbew=="],
 
@@ -1759,6 +1805,8 @@
     "picocolors": ["picocolors@1.1.1", "http://registry.npm.taobao.org/picocolors/-/picocolors-1.1.1.tgz", {}, "sha512-xceH2snhtb5M9liqDsmEw56le376mTZkEX/jEb/RxNFyegNul7eNslCXP9FDj/Lcu0X8KEyMceP2ntpaHrDEVA=="],
 
     "picomatch": ["picomatch@4.0.5", "http://registry.npm.taobao.org/picomatch/-/picomatch-4.0.5.tgz", {}, "sha512-RvwwcruNjI1ncT5xRakeyS9Lf8lcItv34KD+aif+VH9kduAyfYBipGh12274xtenIPZ119/R9BdTBa8gAwSh0A=="],
+
+    "pinyin-pro": ["pinyin-pro@3.29.5", "", {}, "sha512-Fk5YoRmtdHqJWqAuzYVG/NzvzeCbaG+ZEwbY6Nbps3QAIrvQQEtcm49frcyCM8i2b5najnzPDtYqrHRYTTiuwQ=="],
 
     "pkg-types": ["pkg-types@1.3.1", "http://registry.npm.taobao.org/pkg-types/-/pkg-types-1.3.1.tgz", { "dependencies": { "confbox": "0.1.8", "mlly": "1.8.2", "pathe": "2.0.3" } }, "sha512-/Jm5M4RvtBFVkKWRu2BLUTNP8/M2a+UwuAX+ae4770q1qVGtfjG+WTCupoZixokjmHiry8uI+dlY8KXYV5HVVQ=="],
 
@@ -1892,6 +1940,8 @@
 
     "saxes": ["saxes@6.0.0", "http://registry.npm.taobao.org/saxes/-/saxes-6.0.0.tgz", { "dependencies": { "xmlchars": "2.2.0" } }, "sha512-xAg7SOnEhrm5zI3puOOKyy1OMcMlIJZYNJY7xLBwSze0UjhPLnWfj2GF2EpT0jmzaJKIWKHLsaSSajf35bcYnA=="],
 
+    "section-matter": ["section-matter@1.0.0", "", { "dependencies": { "extend-shallow": "^2.0.1", "kind-of": "^6.0.0" } }, "sha512-vfD3pmTzGpufjScBh50YHKzEu2lxBWhVEHsNGoEXmCmn2hKGfeNLYMzCJpe8cD7gqX7TJluOVpBkAequ6dgMmA=="],
+
     "semver": ["semver@7.8.5", "http://registry.npm.taobao.org/semver/-/semver-7.8.5.tgz", { "bin": { "semver": "bin/semver.js" } }, "sha512-Y7/KDsb8LjooZpwaqGyulO6DQlksgCncchHGk+sZIY4SBvUocMBEFH5Ur1fI4dV+Jvl0w6cjvucaIi40puRioA=="],
 
     "send": ["send@0.19.2", "http://registry.npm.taobao.org/send/-/send-0.19.2.tgz", { "dependencies": { "debug": "2.6.9", "depd": "2.0.0", "destroy": "1.2.0", "encodeurl": "2.0.0", "escape-html": "1.0.3", "etag": "1.8.1", "fresh": "0.5.2", "http-errors": "2.0.1", "mime": "1.6.0", "ms": "2.1.3", "on-finished": "2.4.1", "range-parser": "1.2.1", "statuses": "2.0.2" } }, "sha512-VMbMxbDeehAxpOtWJXlcUS5E8iXh6QmN+BkRX1GARS3wRaXEEgzCcB10gTQazO42tpNIya8xIyNx8fll1OFPrg=="],
@@ -1978,6 +2028,8 @@
 
     "strip-ansi": ["strip-ansi@5.1.0", "http://registry.npm.taobao.org/strip-ansi/-/strip-ansi-5.1.0.tgz", { "dependencies": { "ansi-regex": "4.1.0" } }, "sha512-TjxrkPONqO2Z8QDCpeE2j6n0M6EwxzyDgzEeGp+FbdvaJAt//ClYi6W5my+3ROlC/hZX2KACUwDfK49Ka5eDvg=="],
 
+    "strip-bom-string": ["strip-bom-string@1.0.0", "", {}, "sha512-uCC2VHvQRYu+lMh4My/sFNmF2klFymLX1wHJeXnbEJERpV/ZsVuonzerjfrGpIGF7LBVa1O7i9kjiWvJiFck8g=="],
+
     "strip-final-newline": ["strip-final-newline@4.0.0", "http://registry.npm.taobao.org/strip-final-newline/-/strip-final-newline-4.0.0.tgz", {}, "sha512-aulFJcD6YK8V1G7iRB5tigAP4TsHBZZrOV8pjV++zdUwmeV8uzbY7yn6h9MswN62adStNZFuCIx4haBnRuMDaw=="],
 
     "strnum": ["strnum@2.4.2", "http://registry.npm.taobao.org/strnum/-/strnum-2.4.2.tgz", { "dependencies": { "anynum": "1.0.1" } }, "sha512-rDG3Ah4TV0k1hWvLSzkZtMmLN9+eS+h3knq4MP6A42Y3Yh5qGNnOUs1jJkoSr8FG5dsL28c7KgkIBzSEykqtuw=="],
@@ -1988,11 +2040,11 @@
 
     "supports-color": ["supports-color@5.3.0", "http://registry.npm.taobao.org/supports-color/-/supports-color-5.3.0.tgz", { "dependencies": { "has-flag": "3.0.0" } }, "sha512-0aP01LLIskjKs3lq52EC0aGBAJhLq7B2Rd8HC/DR/PtNNpcLilNmHC12O+hu0usQpo7wtHNRqtrhBwtDb0+dNg=="],
 
-    "svelte": ["svelte@5.56.10", "http://registry.npm.taobao.org/svelte/-/svelte-5.56.10.tgz", { "dependencies": { "@jridgewell/remapping": "2.3.5", "@jridgewell/sourcemap-codec": "1.5.0", "@sveltejs/acorn-typescript": "1.0.13", "@types/estree": "1.0.9", "@types/trusted-types": "2.0.7", "acorn": "8.18.0", "aria-query": "5.3.1", "axobject-query": "4.1.0", "clsx": "2.1.1", "devalue": "5.9.1", "esm-env": "1.2.2", "esrap": "2.3.5", "is-reference": "3.0.3", "locate-character": "3.0.0", "magic-string": "0.30.11", "zimmerframe": "1.1.4" } }, "sha512-Lcxbj8I/KAbpY+VjtY4ENQBV0dDCipfGAhqb51XQZ67CIQqXgsv/8dPkbILaj4Fb6/b6JAEM/PIVbILXgDQy2g=="],
-
     "svgo": ["svgo@4.0.2", "http://registry.npm.taobao.org/svgo/-/svgo-4.0.2.tgz", { "dependencies": { "commander": "11.1.0", "css-select": "5.1.0", "css-tree": "3.2.1", "css-what": "6.1.0", "csso": "5.0.5", "picocolors": "1.1.1", "sax": "1.6.1" }, "bin": "./bin/svgo.js" }, "sha512-ekx94z1rRc5LDi6oSUaeRnYhd0UOJxdtQCL2rF8xpWxD3TPAsISWOrxezqGovqS38GRZOdpDfvQe3ts6F7nsng=="],
 
     "symbol-tree": ["symbol-tree@3.2.4", "http://registry.npm.taobao.org/symbol-tree/-/symbol-tree-3.2.4.tgz", {}, "sha512-9QNk5KwDF+Bvz+PyObkmSYjI5ksVUYtjW7AU22r2NKcfLJcXp96hkDWU3+XndOsUb+AQ9QhfzfCT2O+CNWT5Tw=="],
+
+    "tar": ["tar@7.5.24", "", { "dependencies": { "@isaacs/fs-minipass": "^4.0.0", "chownr": "^3.0.0", "minipass": "^7.1.2", "minizlib": "^3.1.0", "yallist": "^5.0.0" } }, "sha512-to/OxuCk5DeVONcjjODT7aeoRq5NIPPlfPc0tNML+wLlnf6u5BcJz97Uukv3pT3jzorkFhUevylkAiBr+ZmV2w=="],
 
     "tar-fs": ["tar-fs@3.1.3", "http://registry.npm.taobao.org/tar-fs/-/tar-fs-3.1.3.tgz", { "dependencies": { "pump": "3.0.4", "tar-stream": "3.2.0" }, "optionalDependencies": { "bare-fs": "4.8.0", "bare-path": "3.1.1" } }, "sha512-/hU4AXnIdZu+Gvl1pk0oI5f5HxWsCJRtY2aFaJdk9VvyL48DWU6iU5WAIPG+wIi1YvWA6eTJvIviP/tMAZZNwQ=="],
 
@@ -2230,7 +2282,7 @@
 
     "y18n": ["y18n@5.0.8", "http://registry.npm.taobao.org/y18n/-/y18n-5.0.8.tgz", {}, "sha512-0pfFzegeDWJHJIAmTLRP2DwHjdF5s7jo9tuztdQxAhINCdvS+3nGINqPd00AphqJR/0LhANUS6/+7SCb98YOfA=="],
 
-    "yallist": ["yallist@3.1.1", "http://registry.npm.taobao.org/yallist/-/yallist-3.1.1.tgz", {}, "sha512-a4UGQaWPH59mOXUYnAG2ewncQS4i4F43Tv3JoAM+s2VDAmS9NsK8GpDMLrCHPksFT7h3K6TOoUNn2pb7RoXx4g=="],
+    "yallist": ["yallist@5.0.0", "", {}, "sha512-YgvUTfwqyc7UXVMrB+SImsVYSmTS8X/tSrtdNZMImM+n7+QTriRXyXim0mBrTXNeqzVF0KWGgHPeiyViFFrNDw=="],
 
     "yaml": ["yaml@2.9.0", "http://registry.npm.taobao.org/yaml/-/yaml-2.9.0.tgz", { "bin": { "yaml": "bin.mjs" } }, "sha512-2AvhNX3mb8zd6Zy7INTtSpl1F15HW6Wnqj0srWlkKLcpYl/gMIMJiyuGq2KeI2YFxUPjdlB+3Lc10seMLtL4cA=="],
 
@@ -2245,8 +2297,6 @@
     "yocto-queue": ["yocto-queue@1.2.2", "http://registry.npm.taobao.org/yocto-queue/-/yocto-queue-1.2.2.tgz", {}, "sha512-4LCcse/U2MHZ63HAJVE+v71o7yOdIe4cZ70Wpf8D/IyjDKYQLV5GD46B+hSTjJsvV5PztjvHoU580EftxjDZFQ=="],
 
     "yoctocolors": ["yoctocolors@2.2.0", "http://registry.npm.taobao.org/yoctocolors/-/yoctocolors-2.2.0.tgz", {}, "sha512-xYqdZFUK/VYazNl/oCDYN+3WloWQwMfZxBoiNt6qNyk+xfOdi598muWE42rNZFp1kNOiqW936q5RhUdnpqElSg=="],
-
-    "zimmerframe": ["zimmerframe@1.1.4", "http://registry.npm.taobao.org/zimmerframe/-/zimmerframe-1.1.4.tgz", {}, "sha512-B58NGBEoc8Y9MWWCQGl/gq9xBCe4IiKM0a2x7GZdQKOW5Exr8S1W24J6OgM1njK8xCRGvAJIL/MxXHf6SkmQKQ=="],
 
     "zod": ["zod@4.4.3", "http://registry.npm.taobao.org/zod/-/zod-4.4.3.tgz", {}, "sha512-ytENFjIJFl2UwYglde2jchW2Hwm4GJFLDiSXWdTrJQBIN9Fcyp7n4DhxJEiWNAJMV1/BqWfW/kkg71UDcHJyTQ=="],
 
@@ -2285,6 +2335,8 @@
     "@formatjs/icu-skeleton-parser/tslib": ["tslib@2.8.1", "http://registry.npm.taobao.org/tslib/-/tslib-2.8.1.tgz", {}, "sha512-oJFu94HQb+KVduSUQL7wnpmqnfmLsOA/nAh6b6EH0wCEoK0/mPeXU6c3wKDV83MkOuHPRHtSXKKU99IBazS/2w=="],
 
     "@formatjs/intl-localematcher/tslib": ["tslib@2.8.1", "http://registry.npm.taobao.org/tslib/-/tslib-2.8.1.tgz", {}, "sha512-oJFu94HQb+KVduSUQL7wnpmqnfmLsOA/nAh6b6EH0wCEoK0/mPeXU6c3wKDV83MkOuHPRHtSXKKU99IBazS/2w=="],
+
+    "@hyacine/plugin-astro/@astrojs/compiler": ["@astrojs/compiler@3.0.1", "", {}, "sha512-z97oYbdebO5aoWzuJ/8q5hLK232+17KcLZ7cJ8BCWk6+qNzVxn/gftC0KzMBUTD8WAaBkPpNSQK6PXLnNrZ0CA=="],
 
     "@img/sharp-wasm32/@emnapi/runtime": ["@emnapi/runtime@1.11.3", "http://registry.npm.taobao.org/@emnapi/runtime/-/runtime-1.11.3.tgz", { "dependencies": { "tslib": "2.8.1" } }, "sha512-Xz4Tpyki7XyrpbUK1jR1AhdAdaXyhhY4lZ3neLodmhpuWfy2PAQN5B46sAiU4liOXGLkHypn/qU+jvfWSCYYLA=="],
 
@@ -2386,8 +2438,6 @@
 
     "escodegen/source-map": ["source-map@0.6.1", "http://registry.npm.taobao.org/source-map/-/source-map-0.6.1.tgz", {}, "sha512-UjgapumWlbMhkBgzT7Ykc5YXUT46F0iKu8SGXq0bcwP5dz/h0Plj6enJqjz1Zbq2l5WaqYnrVbwWOWMyF3F47g=="],
 
-    "esrap/@jridgewell/sourcemap-codec": ["@jridgewell/sourcemap-codec@1.4.15", "http://registry.npm.taobao.org/@jridgewell/sourcemap-codec/-/sourcemap-codec-1.4.15.tgz", {}, "sha512-eF2rxCRulEKXHTRiDrDy6erMYWqNw4LPdQ8UQA4huuxaQsVeRPFl2oM8oDGxMFhJUWZf9McpLtJasDDZb/Bpeg=="],
-
     "execa/figures": ["figures@6.1.0", "http://registry.npm.taobao.org/figures/-/figures-6.1.0.tgz", { "dependencies": { "is-unicode-supported": "2.1.0" } }, "sha512-d+l3qxjSesT4V7v2fh+QnmFnUWv9lSpjarhShNTgBOfA0ttejbQUAlHLitbjkoRiDulW0OPoQPYIGhIC8ohejg=="],
 
     "express/cookie": ["cookie@0.7.1", "http://registry.npm.taobao.org/cookie/-/cookie-0.7.1.tgz", {}, "sha512-6DnInpx7SJ2AK3+CTUE/ZM0vWTUboZCegxhC2xiIydHR9jNuTAASBrfEpHhiGOZw/nX51bHt6YQl8jsGo4y/0w=="],
@@ -2411,6 +2461,8 @@
     "fontaine/unplugin": ["unplugin@2.3.2", "http://registry.npm.taobao.org/unplugin/-/unplugin-2.3.2.tgz", { "dependencies": { "acorn": "8.18.0", "picomatch": "4.0.5", "webpack-virtual-modules": "0.6.2" } }, "sha512-3n7YA46rROb3zSj8fFxtxC/PqoyvYQ0llwz9wtUPUutr9ig09C8gGo5CWCwHrUzlqC1LLR43kxp5vEIyH1ac1w=="],
 
     "get-uri/fs-extra": ["fs-extra@8.1.0", "http://registry.npm.taobao.org/fs-extra/-/fs-extra-8.1.0.tgz", { "dependencies": { "graceful-fs": "4.2.11", "jsonfile": "4.0.0", "universalify": "0.1.2" } }, "sha512-yhlQgA6mnOJUKOsRUFsgJdQCvkKhcz8tlZG5HBQfReYZy46OwLcY+Zia0mtdHsOo9y/hP+CxMN0TU9QxoOtG4g=="],
+
+    "gray-matter/js-yaml": ["js-yaml@3.15.1", "http://registry.npm.taobao.org/js-yaml/-/js-yaml-3.15.1.tgz", { "dependencies": { "argparse": "1.0.7", "esprima": "4.0.1" }, "bin": { "js-yaml": "bin/js-yaml.js" } }, "sha512-S99WuO3HlhO3XN41EtYUNl9zzXjoJx7QvmipxsJVxtCBT0YHEFy+iOJhjSvrmV12nYhWpZaM8lPHkJm0yUMbag=="],
 
     "hast-util-from-html/parse5": ["parse5@7.0.0", "http://registry.npm.taobao.org/parse5/-/parse5-7.0.0.tgz", { "dependencies": { "entities": "4.3.0" } }, "sha512-y/t8IXSPWTuRZqXc0ajH/UwDj4mnqLEbSttNbThcFhGrZuOyoyvNBO85PBp2jQa55wY9d07PBNjsK8ZP3K5U6g=="],
 
@@ -2506,11 +2558,7 @@
 
     "string-width/strip-ansi": ["strip-ansi@6.0.1", "http://registry.npm.taobao.org/strip-ansi/-/strip-ansi-6.0.1.tgz", { "dependencies": { "ansi-regex": "5.0.1" } }, "sha512-Y38VPSHcqkFrCpFnQ9vuSXmquuv5oXOKpGeT6aGrr3o3Gc9AlVa6JBfUSOCnbxGGZF+/0ooI7KrPuUSztUdU5A=="],
 
-    "svelte/@jridgewell/sourcemap-codec": ["@jridgewell/sourcemap-codec@1.5.0", "http://registry.npm.taobao.org/@jridgewell/sourcemap-codec/-/sourcemap-codec-1.5.0.tgz", {}, "sha512-gv3ZRaISU3fjPAgNsriBRqGWQL6quFx04YMPW/zD8XMLsU32mhCCbfbO6KZFLjvYpCZ8zyDEgqsgf+PwPaM7GQ=="],
-
-    "svelte/aria-query": ["aria-query@5.3.1", "http://registry.npm.taobao.org/aria-query/-/aria-query-5.3.1.tgz", {}, "sha512-Z/ZeOgVl7bcSYZ/u/rh0fOpvEpq//LZmdbkXyc7syVzjPAhfOa9ebsdTSjEBDU4vs5nC98Kfduj1uFo0qyET3g=="],
-
-    "svelte/magic-string": ["magic-string@0.30.11", "http://registry.npm.taobao.org/magic-string/-/magic-string-0.30.11.tgz", { "dependencies": { "@jridgewell/sourcemap-codec": "1.5.0" } }, "sha512-+Wri9p0QHMy+545hKww7YAu5NyzF8iomPL/RQazugQ9+Ez4Ic3mERMd8ZTX5rfK944j+560ZJi8iAwgak1Ac7A=="],
+    "svgo/commander": ["commander@11.1.0", "http://registry.npm.taobao.org/commander/-/commander-11.1.0.tgz", {}, "sha512-yPVavfyCcRhmorC7rWlkHn15b4wDVgVmBA7kV4QVBsF7kv/9TKJAbAXVTxvTnwP8HHKjRCJDClKbciiYS7p0DQ=="],
 
     "tldts/tldts-core": ["tldts-core@7.4.10", "http://registry.npm.taobao.org/tldts-core/-/tldts-core-7.4.10.tgz", {}, "sha512-KnQjp53ZekKgm/r3l+u8kJGGzYgrWdP8+Mql7a4vijh2WE0IrZWspQj/TpTxDho/YxO+AnOZnIjQcCD+q6iJsw=="],
 
@@ -2559,6 +2607,8 @@
     "@astrojs/markdown-satteri/satteri/@bruits/satteri-win32-x64-msvc": ["@bruits/satteri-win32-x64-msvc@0.10.5", "http://registry.npm.taobao.org/@bruits/satteri-win32-x64-msvc/-/satteri-win32-x64-msvc-0.10.5.tgz", { "os": "win32", "cpu": "x64" }, "sha512-C3IfPvfvMXmlzBxaMPKFS1XiuV9pu2mC7YqkPk7PSvTgPZ8gbdASIpHpztDLvTTQjqZ0z1Ol8tK5X+V6XXC0wQ=="],
 
     "@babel/generator/@jridgewell/gen-mapping/@jridgewell/sourcemap-codec": ["@jridgewell/sourcemap-codec@1.5.0", "http://registry.npm.taobao.org/@jridgewell/sourcemap-codec/-/sourcemap-codec-1.5.0.tgz", {}, "sha512-gv3ZRaISU3fjPAgNsriBRqGWQL6quFx04YMPW/zD8XMLsU32mhCCbfbO6KZFLjvYpCZ8zyDEgqsgf+PwPaM7GQ=="],
+
+    "@babel/helper-compilation-targets/lru-cache/yallist": ["yallist@3.1.1", "http://registry.npm.taobao.org/yallist/-/yallist-3.1.1.tgz", {}, "sha512-a4UGQaWPH59mOXUYnAG2ewncQS4i4F43Tv3JoAM+s2VDAmS9NsK8GpDMLrCHPksFT7h3K6TOoUNn2pb7RoXx4g=="],
 
     "@img/sharp-wasm32/@emnapi/runtime/tslib": ["tslib@2.8.1", "http://registry.npm.taobao.org/tslib/-/tslib-2.8.1.tgz", {}, "sha512-oJFu94HQb+KVduSUQL7wnpmqnfmLsOA/nAh6b6EH0wCEoK0/mPeXU6c3wKDV83MkOuHPRHtSXKKU99IBazS/2w=="],
 
@@ -2637,6 +2687,8 @@
     "get-uri/fs-extra/jsonfile": ["jsonfile@4.0.0", "http://registry.npm.taobao.org/jsonfile/-/jsonfile-4.0.0.tgz", { "optionalDependencies": { "graceful-fs": "4.2.11" } }, "sha512-m6F1R3z8jjlf2imQHS2Qez5sjKWQzbuuhuJ/FKYFRZvPE3PuHcSMVZzfsLhGVOkfd20obL5SWEBew5ShlquNxg=="],
 
     "get-uri/fs-extra/universalify": ["universalify@0.1.2", "http://registry.npm.taobao.org/universalify/-/universalify-0.1.2.tgz", {}, "sha512-rBJeI5CXAlmy1pV+617WB9J63U6XcazHHF2f2dbJix4XzpUF0RS3Zbj0FGIOCAva5P/d/GBOYaACQ1w+0azUkg=="],
+
+    "gray-matter/js-yaml/argparse": ["argparse@1.0.7", "http://registry.npm.taobao.org/argparse/-/argparse-1.0.7.tgz", { "dependencies": { "sprintf-js": "1.0.3" } }, "sha512-svfNOD2ovohwmmIi/Y1NtBuc53G8RhPLeIMBwB0uTK8pXV1yu0+ZVzj+XHFDFWAPYflfOvPLQxjUB8WpnObhjg=="],
 
     "hast-util-from-html/parse5/entities": ["entities@4.3.0", "http://registry.npm.taobao.org/entities/-/entities-4.3.0.tgz", {}, "sha512-/iP1rZrSEJ0DTlPiX+jbzlA3eVkY/e8L8SozroF395fIqE3TYF/Nz7YOMAawta+vLmyJ/hkGNNPcSbMADCCXbg=="],
 
