@@ -1,6 +1,11 @@
 name = "astro-blog-shokax"
 compatibility_date = "2026-08-22"
 
+# 主域名指向新博客；根域继续由现有 Cloudflare 规则跳转到 www。
+routes = [
+  { pattern = "www.sugarcanecat.cn/*", zone_name = "sugarcanecat.cn" },
+]
+
 # Workers Static Assets — 纯静态（无 SSR / 无 adapter），Astro 构建产物
 # 配合 pnpm-workspace.yaml 的 allowBuilds.workerd（否则 pnpm 11 拒绝下载 workerd 二进制）
 [assets]
