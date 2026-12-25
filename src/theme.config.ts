@@ -1,266 +1,195 @@
 import { defineConfig } from "./toolkit/themeConfig";
 
 export default defineConfig({
-  "siteName": "Sugarcane",
-  "locale": "zh-CN",
-  "analytics": {
-    "googleAnalytics": {
-      "measurementId": ""
+  siteName: "Sugarcane",
+  locale: "zh-CN",
+  analytics: {
+    googleAnalytics: {
+      measurementId: "",
     },
-    "umami": {
-      "websiteId": "",
-      "scriptUrl": ""
-    }
+    umami: {
+      websiteId: "",
+      scriptUrl: "",
+    },
   },
-  "nav": [
+  nav: [
     {
-      "dropbox": {
-        "enable": true,
-        "items": []
-      },
-      "href": "/",
-      "icon": "i-ri-home-line",
-      "text": "首页"
+      dropbox: { enable: true, items: [] },
+      href: "/",
+      icon: "i-ri-home-line",
+      text: "首页",
     },
     {
-      "dropbox": {
-        "enable": true,
-        "items": []
-      },
-      "href": "/about/",
-      "icon": "i-ri-user-3-line",
-      "text": "关于"
+      dropbox: { enable: true, items: [] },
+      href: "/about/",
+      icon: "i-ri-user-3-line",
+      text: "关于",
     },
     {
-      "dropbox": {
-        "enable": true,
-        "items": [
+      dropbox: {
+        enable: true,
+        items: [
           {
-            "dropbox": {
-              "enable": true,
-              "items": []
-            },
-            "href": "/categories/",
-            "icon": "i-ri-book-shelf-fill",
-            "text": "分类"
+            href: "/categories/",
+            icon: "i-ri-book-shelf-fill",
+            text: "分类",
           },
           {
-            "dropbox": {
-              "enable": true,
-              "items": []
-            },
-            "href": "/tags/",
-            "icon": "i-ri-price-tag-3-fill",
-            "text": "标签"
+            href: "/tags/",
+            icon: "i-ri-price-tag-3-fill",
+            text: "标签",
           },
           {
-            "dropbox": {
-              "enable": true,
-              "items": []
-            },
-            "href": "/archives/",
-            "icon": "i-ri-archive-line",
-            "text": "归档"
-          }
-        ]
+            href: "/archives/",
+            icon: "i-ri-archive-line",
+            text: "归档",
+          },
+        ],
       },
-      "href": "/random/",
-      "icon": "i-ri-quill-pen-fill",
-      "text": "文章"
+      href: "/random/",
+      icon: "i-ri-quill-pen-fill",
+      text: "文章",
     },
     {
-      "dropbox": {
-        "enable": true,
-        "items": []
-      },
-      "href": "/friends/",
-      "icon": "i-ri-link",
-      "text": "友链"
+      dropbox: { enable: true, items: [] },
+      href: "/friends/",
+      icon: "i-ri-link",
+      text: "友链",
     },
     {
-      "dropbox": {
-        "enable": true,
-        "items": []
-      },
-      "href": "/moments/",
-      "icon": "i-ri-chat-quote-line",
-      "text": "动态"
+      dropbox: { enable: true, items: [] },
+      href: "/moments/",
+      icon: "i-ri-chat-quote-line",
+      text: "动态",
     },
     {
-      "dropbox": {
-        "enable": true,
-        "items": []
-      },
-      "href": "/statistics/",
-      "icon": "i-ri-bar-chart-box-line",
-      "text": "统计"
-    }
+      dropbox: { enable: true, items: [] },
+      href: "/statistics/",
+      icon: "i-ri-bar-chart-box-line",
+      text: "统计",
+    },
   ],
-  "brand": {
-    "title": "Sugarcane",
-    "subtitle": "甘蔗",
-    "logo": "🐭🐭"
+  brand: {
+    title: "Sugarcane",
+    subtitle: "甘蔗",
+    logo: "🐭🐭",
   },
-  "cover": {
-    "enable": true,
-    "preload": true,
-    "advancedCarousel": false,
-    "fixedCover": {
-      "enable": true,
-      "url": "cover-4"
+  cover: {
+    enable: true,
+    preload: true,
+    advancedCarousel: true,
+    fixedCover: {
+      enable: false,
+      url: "cover-4",
     },
-    "coverUrls": [],
-    "nextGradientCover": false
+    coverUrls: [],
+    nextGradientCover: true,
   },
-  "sidebar": {
-    "author": "甘蔗",
-    "description": "Anime Lover · Tech Enthusiast",
-    "social": {},
-    "menu": []
-  },
-  "footer": {
-    "since": 2025,
-    "icon": {
-      "name": "sakura rotate",
-      "color": "var(--color-pink)"
-    },
-    "count": true,
-    "powered": true,
-    "icp": {
-      "enable": true,
-      "icpnumber": "津ICP备2022001375号",
-      "icpurl": "https://beian.miit.gov.cn/"
-    }
-  },
-  "tagCloud": {
-    "startColor": "var(--grey-6)",
-    "endColor": "var(--color-blue)"
-  },
-  "widgets": {
-    "randomPosts": true,
-    "recentComments": true,
-    "recentCommentsLimit": 10
-  },
-  "comments": {
-    "enable": false,
-    "waline": {
-      "serverURL": "",
-      "lang": "zh-CN"
-    }
-  },
-  "hyc": {
-    "enable": false,
-    "aiSummary": {
-      "enable": true,
-      "title": "AI 摘要",
-      "showModel": true,
-      "cardExcerptSource": "default"
-    },
-    "aiRecommend": {
-      "enable": true,
-      "limit": 3,
-      "minSimilarity": 0.4
-    }
-  },
-  "diagnostics": {
-    "suppressFsWatcherMaxListenersWarning": true
-  },
-  "nyxPlayer": {
-    "enable": false,
-    "preset": "shokax",
-    "darkModeTarget": ":root[data-theme=\"dark\"]",
-    "metingBaseURL": "https://meting.api.zkz098.cn",
-    "metingUrlSource": "outer",
-    "urls": [
-      {
-        "name": "默认歌单",
-        "url": "https://music.163.com/#/playlist?id=2943811283"
-      }
-    ]
-  },
-  "visibilityTitle": {
-    "enable": true,
-    "leaveTitle": "👀我等你回来~",
-    "returnTitle": "🎉 欢迎回来！",
-    "restoreDelay": 3000
-  },
-  "home": {
-    "selectedCategories": [
-      {
-        "name": "Tutorial"
+  sidebar: {
+    author: "甘蔗",
+    description: "甘蔗🐭🐭的小破站，记录自己的生活~",
+    social: {
+      github: {
+        url: "https://github.com/sugarcanecat",
+        icon: "i-ri-github-fill",
+        color: "#191717",
       },
-      {
-        "name": "Frontend"
-      }
+      youtube: {
+        url: "https://www.youtube.com/@sugarcanecat",
+        icon: "i-ri-youtube-fill",
+      },
+      instagram: {
+        url: "https://www.instagram.com/sugarcane3at/",
+        icon: "i-ri-instagram-fill",
+      },
+    },
+    menu: [],
+  },
+  footer: {
+    since: 2022,
+    icon: {
+      name: "sakura rotate",
+      color: "#ffc0cb",
+    },
+    count: true,
+    powered: true,
+    icp: {
+      enable: false,
+    },
+  },
+  tagCloud: {
+    startColor: "#72cecf",
+    endColor: "#ffbac3",
+  },
+  widgets: {
+    randomPosts: true,
+    recentComments: true,
+    recentCommentsLimit: 10,
+  },
+  comments: {
+    enable: false,
+    waline: {
+      serverURL: "",
+      lang: "zh-CN",
+    },
+  },
+  hyc: {
+    enable: false,
+    aiSummary: {
+      enable: false,
+    },
+    aiRecommend: {
+      enable: false,
+    },
+  },
+  diagnostics: {
+    suppressFsWatcherMaxListenersWarning: true,
+  },
+  nyxPlayer: {
+    enable: false,
+  },
+  visibilityTitle: {
+    enable: true,
+    leaveTitle: "👀我等你回来~",
+    returnTitle: "🎉 欢迎回来！",
+    restoreDelay: 3000,
+  },
+  home: {
+    // 旧站首页只精选有封面图的六个分类；网络安全仍在全部分类页中。
+    selectedCategories: [
+      { name: "安恒杯", cover: "/images/categories/anheng-cup.webp" },
+      { name: "Sui学习", cover: "/images/categories/sui-study.webp" },
+      { name: "我所热爱的", cover: "/images/categories/what-i-love.webp" },
+      { name: "线上赛", cover: "/images/categories/online-contests.webp" },
+      { name: "红明谷杯", cover: "/images/categories/hongminggu-cup.webp" },
+      { name: "hgame比赛", cover: "/images/categories/hgame.webp" },
     ],
-    "pageSize": 5,
-    "title": {
-      "behavior": "default",
-      "customTitle": ""
-    }
+    pageSize: 10,
+    title: {
+      behavior: "default",
+      customTitle: "",
+    },
   },
-  "layout": {
-    "mode": "three-column",
-    "rightSidebar": {
-      "order": [
-        "announcement",
-        "search",
-        "calendar",
-        "recentMoments",
-        "randomPosts",
-        "tagCloud"
-      ],
-      "announcement": true,
-      "search": true,
-      "calendar": true,
-      "recentMoments": true,
-      "randomPosts": true,
-      "tagCloud": true
-    }
+  layout: {
+    mode: "three-column",
+    rightSidebar: {
+      order: ["announcement", "search", "calendar", "recentMoments", "randomPosts", "tagCloud"],
+      announcement: true,
+      search: true,
+      calendar: true,
+      recentMoments: true,
+      randomPosts: true,
+      tagCloud: true,
+    },
   },
-  "friends": {
-    "title": "友链",
-    "description": "卡片式展示，支持站点预览与主题色点缀。",
-    "comments": false,
-    "links": [
-      {
-        "author": "Astro Team",
-        "avatar": "https://avatars.githubusercontent.com/u/44914786?s=200&v=4",
-        "color": "var(--color-orange)",
-        "desc": "全站体验轻快的静态站点框架，适合内容型站点与博客。",
-        "siteImage": "https://astro.build/assets/press/astro-logo-dark.svg",
-        "title": "Astro",
-        "url": "https://astro.build/"
-      },
-      {
-        "author": "Svelte Team",
-        "avatar": "https://avatars.githubusercontent.com/u/23617963?s=200&v=4",
-        "color": "var(--color-red)",
-        "desc": "编译时框架，现代与简洁，组件写起来很顺手。",
-        "title": "Svelte",
-        "url": "https://svelte.dev/"
-      },
-      {
-        "author": "Vite Team",
-        "avatar": "https://avatars.githubusercontent.com/u/65625612?s=200&v=4",
-        "color": "var(--color-blue)",
-        "desc": "快速的前端开发构建工具，HMR 体验很棒。",
-        "title": "Vite",
-        "url": "https://vite.dev/"
-      },
-      {
-        "author": "Bun Team",
-        "avatar": "https://avatars.githubusercontent.com/u/108928776?s=200&v=4",
-        "color": "var(--color-green)",
-        "desc": "一体化 JavaScript 运行时，速度与工具链兼备。",
-        "siteImage": "https://bun.sh/logo.svg",
-        "title": "Bun",
-        "url": "https://bun.sh/"
-      }
-    ]
+  friends: {
+    title: "友链",
+    description: "朋友们的小站，欢迎来逛逛。",
+    comments: false,
+    links: [],
   },
-  "copyright": {
-    "license": "CC-BY-NC-SA-4.0",
-    "show": true
-  }
+  copyright: {
+    license: "CC-BY-NC-SA-4.0",
+    show: true,
+  },
 });

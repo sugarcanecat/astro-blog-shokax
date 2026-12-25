@@ -1,0 +1,23 @@
+# Hexo ShokaX -> Astro ShokaX
+# Sources: the 16 legacy article URLs published in https://www.sugarcanecat.cn/rss.xml
+# Destinations: the actual generated Astro post routes (ASCII is lowercased and punctuation is slugified).
+# Cloudflare Workers Static Assets / Pages parses this file before serving assets.
+/2024/12/01/%E7%BA%BF%E4%B8%8A%E8%B5%9B/%E7%AC%AC%E4%B8%80%E5%B1%8AWuCup/ /posts/%E7%BA%BF%E4%B8%8A%E8%B5%9B/%E7%AC%AC%E4%B8%80%E5%B1%8Awucup/ 301
+/2024/11/23/%E7%BA%BF%E4%B8%8A%E8%B5%9B/%E6%B7%B1%E8%82%B2%E6%9D%AF2024/ /posts/%E7%BA%BF%E4%B8%8A%E8%B5%9B/%E6%B7%B1%E8%82%B2%E6%9D%AF2024/ 301
+/2024/11/18/hgame%E6%AF%94%E8%B5%9B/hgame2024-week2/ /posts/hgame%E6%AF%94%E8%B5%9B/hgame2024-week2/ 301
+/2024/11/18/hgame%E6%AF%94%E8%B5%9B/hgame2024-week1/ /posts/hgame%E6%AF%94%E8%B5%9B/hgame2024-week1/ 301
+/2024/11/18/%E7%BA%BF%E4%B8%8A%E8%B5%9B/SICTF%20Round4/ /posts/%E7%BA%BF%E4%B8%8A%E8%B5%9B/sictf-round4/ 301
+/2024/11/18/%E7%BA%BF%E4%B8%8A%E8%B5%9B/BaseCTF/ /posts/%E7%BA%BF%E4%B8%8A%E8%B5%9B/basectf/ 301
+/2024/11/18/%E7%BA%BF%E4%B8%8A%E8%B5%9B/SHCTF/ /posts/%E7%BA%BF%E4%B8%8A%E8%B5%9B/shctf/ 301
+/2024/11/18/%E5%AE%89%E6%81%92%E6%9D%AF/2024%E5%B9%B4%E2%80%9C%E5%AE%89%E6%81%92%E6%9D%AF%E2%80%9D/ /posts/%E5%AE%89%E6%81%92%E6%9D%AF/2024%E5%B9%B4%E5%AE%89%E6%81%92%E6%9D%AF/ 301
+/2024/11/17/%E7%BA%BF%E4%B8%8A%E8%B5%9B/%E8%9C%80%E9%81%93%E5%B1%B1%E9%AB%98%E6%A0%A1%E8%81%94%E5%90%88%E5%85%AC%E7%9B%8A%E8%B5%9B/ /posts/%E7%BA%BF%E4%B8%8A%E8%B5%9B/%E8%9C%80%E9%81%93%E5%B1%B1%E9%AB%98%E6%A0%A1%E8%81%94%E5%90%88%E5%85%AC%E7%9B%8A%E8%B5%9B/ 301
+/2024/10/25/%E7%BA%BF%E4%B8%8A%E8%B5%9B/YLCTF2024/ /posts/%E7%BA%BF%E4%B8%8A%E8%B5%9B/ylctf2024/ 301
+/2024/10/06/%E7%BA%BF%E4%B8%8A%E8%B5%9B/0xGame2024/ /posts/%E7%BA%BF%E4%B8%8A%E8%B5%9B/0xgame2024/ 301
+/2024/07/14/Sui%E5%AD%A6%E4%B9%A0/GitHub%E6%8F%90%E4%BA%A4PR/ /posts/sui%E5%AD%A6%E4%B9%A0/github%E6%8F%90%E4%BA%A4pr/ 301
+/2024/07/13/Sui%E5%AD%A6%E4%B9%A0/letsmove/ /posts/sui%E5%AD%A6%E4%B9%A0/letsmove/ 301
+/2024/06/29/%E6%88%91%E6%89%80%E7%83%AD%E7%88%B1%E7%9A%84/GBC-%E4%B8%80%E6%AC%A1%E9%9A%BE%E5%BF%98%E7%9A%84%E8%BF%BD%E7%95%AA%E7%BB%8F%E5%8E%86/ /posts/%E6%88%91%E6%89%80%E7%83%AD%E7%88%B1%E7%9A%84/gbc-%E4%B8%80%E6%AC%A1%E9%9A%BE%E5%BF%98%E7%9A%84%E8%BF%BD%E7%95%AA%E7%BB%8F%E5%8E%86/ 301
+/2024/04/03/%E7%BA%A2%E6%98%8E%E8%B0%B7%E6%9D%AF/%E7%BA%A2%E6%98%8E%E8%B0%B7%E6%9D%AF-2024/ /posts/%E7%BA%A2%E6%98%8E%E8%B0%B7%E6%9D%AF/%E7%BA%A2%E6%98%8E%E8%B0%B7%E6%9D%AF-2024/ 301
+/2023/11/06/Web/%E8%AE%B0%E5%BD%95%E4%B8%80%E6%AC%A1%E5%9F%B9%E8%AE%AD/ /posts/web/%E8%AE%B0%E5%BD%95%E4%B8%80%E6%AC%A1%E5%9F%B9%E8%AE%AD/ 301
+# Legacy Atom and JSON Feed endpoints now converge on the new RSS feed.
+/atom.xml /rss.xml 301
+/feed.json /rss.xml 301

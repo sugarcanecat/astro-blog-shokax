@@ -2,9 +2,10 @@
 title: "SICTF Round4"
 date: 2024-11-03
 categories:
-  - [线上赛]
+  - 线上赛
 tags:
   - 线上赛
+cover: cover.jpg
 ---
 
 # MISC

@@ -2,10 +2,10 @@
 title: "GitHub提交PR"
 date: 2024-07-14
 categories:
-  - [Sui学习]
+  - Sui学习
 tags:
   - GitHub
-
+cover: cover.jpg
 ---
 
 # 用GIt实现GitHub的Pull requests提交

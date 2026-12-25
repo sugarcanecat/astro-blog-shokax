@@ -2,9 +2,10 @@
 title: "SHCTF"
 date: 2024-10-30
 categories:
-  - [线上赛]
+  - 线上赛
 tags:
   - 线上赛
+cover: cover.jpg
 ---
 
 

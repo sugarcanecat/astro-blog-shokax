@@ -1,8 +1,30 @@
 import { defineCovers } from "@/toolkit/coversConfig";
 
+// 从旧站 source/_data/images.yml 迁移的随机封面图池（沿用原有外链）。
 export default defineCovers([
-  "https://example.com/cover1.jpg",
-  "https://example.com/cover2.jpg",
-  "https://example.com/cover3.jpg",
-  // 在此加入自定義封面圖片URL
+  "https://i.postimg.cc/fRQTQWkJ/IMG-1014.png",
+  "https://i.postimg.cc/dt6vpRMS/IMG-7474.png",
+  "https://i.postimg.cc/htnzb1Ly/IMG-7496.png",
+  "https://i.postimg.cc/NFwBqpfZ/IMG-7516.png",
+  "https://i.postimg.cc/MGPnwkhN/IMG-7583.png",
+  "https://i.postimg.cc/xCXcTxQC/IMG-7974.png",
+  "https://i.postimg.cc/mr5gqY9G/IMG-8426.png",
+  "https://i.postimg.cc/2yGh0Jwv/wallhaven-1ppld1.jpg",
+  "https://i.postimg.cc/cHMnJjPj/wallhaven-858k3j.jpg",
+  "https://i.postimg.cc/jd8yNpCY/wallhaven-9dk6vk.png",
+  "https://i.postimg.cc/2j7QjbD6/wallhaven-jx5r6w.jpg",
+  "https://i.postimg.cc/mgtCSmFz/wallhaven-jxl56w.png",
+  "https://i.postimg.cc/nhyjGpJg/wallhaven-jxlv2m.jpg",
+  "https://i.postimg.cc/G21DdrgG/wallhaven-vqgzql.png",
+  "https://i.postimg.cc/SKcXZ3Qs/wallhaven-yxe85x.jpg",
+  "https://i.postimg.cc/FHXRfhv5/IMG-7678.png",
+  "https://i.postimg.cc/wMQ260bK/IMG-7718.jpg",
+  "https://i.postimg.cc/KvHvgwQ6/IMG-2098.jpg",
+  "https://i.postimg.cc/DyB4px66/IMG-2194.png",
+  "https://i.postimg.cc/hvMvwGLv/IMG-2196.png",
+  "https://i.postimg.cc/MT7v75Xy/IMG-2226.jpg",
+  "https://i.postimg.cc/9FrcV1VJ/IMG-2289.png",
+  "https://i.postimg.cc/BQq1CrTt/IMG-2313.png",
+  "https://i.postimg.cc/0y4MPrLJ/IMG-2331.png",
+  "https://i.postimg.cc/hv0QBsBS/IMG-2334.jpg",
 ]);

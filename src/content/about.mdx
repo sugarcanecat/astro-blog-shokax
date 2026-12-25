@@ -1,51 +1,51 @@
 ---
 title: 关于
-description: 这里记录我是谁、这个博客在做什么，以及如何和我交流。
-date: 2026-03-29
-updated: 2026-03-29
+description: 关于甘蔗和甘蔗の农场园。
+date: 2026-12-25
+updated: 2026-12-25
 ---
 
 import AboutDialog from "@/components/AboutDialog";
 import themeConfig from "@/theme.config";
 import { avatar } from "@/components/Images.astro";
 
-export const aboutAuthorName = themeConfig.sidebar?.author || "作者";
+export const aboutAuthorName = themeConfig.sidebar?.author || "甘蔗";
 export const aboutAuthorAvatar = avatar.src;
 
 export const aboutDialogNodes = [
   {
     id: "intro",
-    text: "你好，欢迎来到关于页面。想先了解哪一部分？",
+    text: "你好，欢迎来到甘蔗の农场园。想先了解哪一部分？",
     options: [
       {
         label: "你是谁？",
-        reply: "先介绍一下你自己吧。",
+        reply: "先认识一下博客的主人吧。",
         nextId: "identity",
       },
       {
-        label: "这个博客在写什么？",
-        reply: "这个站点主要会分享什么内容？",
+        label: "这个博客写什么？",
+        reply: "这里都记录些什么？",
         nextId: "blog",
       },
       {
-        label: "技术栈是什么？",
+        label: "这个站点怎么搭建的？",
         reply: "这个站点是怎么搭建的？",
         nextId: "stack",
       },
       {
         label: "怎么联系你？",
-        reply: "如果我想联系你，应该怎么做？",
+        reply: "如果想交流，应该去哪里找你？",
         nextId: "contact",
       },
     ],
   },
   {
     id: "identity",
-    text: "我是一名喜欢写作和折腾前端体验的开发者。这里主要记录实践、思考与长期维护过程中的经验。",
+    text: "我是甘蔗，这里是甘蔗🐭🐭的小破站，用来记录自己的学习、比赛和生活。",
     options: [
       {
-        label: "继续：你平时最关注什么？",
-        reply: "你平时最关注哪些方向？",
+        label: "继续：平时都记录什么？",
+        reply: "你都记录哪些内容？",
         nextId: "focus",
       },
       {
@@ -57,7 +57,7 @@ export const aboutDialogNodes = [
   },
   {
     id: "focus",
-    text: "我更关注：可维护的内容结构、可读性高的代码、以及长期可演进的主题与组件设计。",
+    text: "目前写得比较多的是网络安全和 CTF 比赛题解，也有 Sui 学习和追番感想。",
     options: [
       {
         label: "返回话题菜单",
@@ -68,7 +68,7 @@ export const aboutDialogNodes = [
   },
   {
     id: "blog",
-    text: "内容会覆盖 Astro、Svelte、工程化实践、主题设计，以及一些开发过程中的踩坑和复盘。",
+    text: "文章主要收录在线上赛、hgame比赛、安恒杯、红明谷杯、我所热爱的、Sui学习、网络安全这些分类里，欢迎从首页或归档慢慢翻看。",
     options: [
       {
         label: "返回话题菜单",
@@ -79,7 +79,7 @@ export const aboutDialogNodes = [
   },
   {
     id: "stack",
-    text: "当前站点使用 Astro + Svelte，运行时以 Bun 为主；并且会保持文章页面、搜索与组件交互体验的一致性。",
+    text: "旧站使用 Hexo 和 ShokaX 主题，现在已迁移到 Astro 版 ShokaX。新站使用 Astro、SolidJS 和 UnoCSS 构建，全文搜索由 Pagefind 提供。",
     options: [
       {
         label: "返回话题菜单",
@@ -90,7 +90,7 @@ export const aboutDialogNodes = [
   },
   {
     id: "contact",
-    text: "你可以通过评论区或社交链接联系我。通常我会优先回复和文章主题相关的问题与建议。",
+    text: "可以在侧边栏找到我的 GitHub、YouTube 和 Instagram，欢迎来逛逛。",
     options: [
       {
         label: "返回话题菜单",
@@ -101,27 +101,17 @@ export const aboutDialogNodes = [
   },
 ];
 
-你好，欢迎来到这里。
+你好，我是甘蔗，欢迎来到 **甘蔗の农场园**。
 
-这个页面会长期维护，主要包含三部分：
+这里是甘蔗🐭🐭的小破站，记录自己的学习、比赛和生活。旧站的文章已经迁到这里，之后也会继续在这里更新。
 
-1. 我是谁，以及我在持续关注什么。
-2. 这个博客会写什么、怎么写、为什么这样写。
-3. 如果你想交流，可以通过哪些方式联系我。
-
-为了减少“一次性介绍信息”带来的阅读负担，下面放了一个可交互的对话组件。你可以点击不同选项查看对应回复。
+网站现在使用 Astro 版 ShokaX 搭建。你可以点击下方的对话选项快速了解这个站点，也可以从导航栏查看文章、分类、标签和归档。
 
 <AboutDialog
   client:load
   title="快速对话"
-  intro="选择一个回复选项继续对话。你可以在 about.mdx 里预先定义分支与回复。"
+  intro="点选感兴趣的话题，认识一下这里。"
   authorName={aboutAuthorName}
   authorAvatar={aboutAuthorAvatar}
   nodes={aboutDialogNodes}
 />
-
-你可以直接编辑 `src/content/about.mdx` 里的 `aboutDialogNodes` 来预先定义：
-
-- 对话内容（每个节点的文本）
-- 可选回复（每个按钮）
-- 对应回复（按钮跳转到哪个节点）

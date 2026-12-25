@@ -2,9 +2,10 @@
 title: "YLCTF2024"
 date: 2024-10-25
 categories:
-  - [线上赛]
+  - 线上赛
 tags:
   - 线上赛
+cover: cover.jpg
 ---
 # 2024YLCTF WP MISC篇
 原创: 源鲁安全实验室

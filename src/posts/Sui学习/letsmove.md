@@ -2,10 +2,10 @@
 title: "letsmove-task1"
 date: 2024-07-13
 categories:
-  - [Sui学习]
+  - Sui学习
 tags:
   - Sui
-
+cover: cover.jpg
 ---
 
 # letsmove-task1

@@ -2,10 +2,10 @@
 title: "GIRLS BAND CRY"
 date: 2024-06-29
 categories:
-  - [我所热爱的]
+  - 我所热爱的
 tags:
   - ACG
-
+cover: cover.jpg
 ---
 
 # GIRLS BAND CRY

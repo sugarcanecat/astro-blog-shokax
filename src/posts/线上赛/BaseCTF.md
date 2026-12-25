@@ -2,9 +2,10 @@
 title: "BaseCTF"
 date: 2024-08-15
 categories:
-  - [线上赛]
+  - 线上赛
 tags:
   - 线上赛
+cover: cover.jpg
 ---
 
 

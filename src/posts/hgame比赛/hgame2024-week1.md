@@ -2,10 +2,10 @@
 title: "hgame比赛-week1"
 date: 2024-02-05
 categories:
-  - [hgame比赛]
+  - hgame比赛
 tags:
   - CTF
-
+cover: cover.jpg
 ---
 
 # Misc

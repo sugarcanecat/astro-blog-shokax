@@ -2,9 +2,10 @@
 title: "第一届WuCup"
 date: 2024-12-01
 categories:
-  - [线上赛]
+  - 线上赛
 tags:
   - 线上赛
+cover: cover.jpg
 ---
 # 第一届“吾杯”网络安全技能大赛
 ## Web
@@ -157,4 +158,4 @@ if __name__ == '__main__':
 [![image-20241201220209452.png](https://i.postimg.cc/zBCZKqbR/image-20241201220209452.png)](https://postimg.cc/G8m51wjc)
 
 最后解出text.txt内容：
-![image-20241201220400676](C:\Users\Sugarcane\AppData\Roaming\Typora\typora-user-images\image-20241201220400676.png)
+> 注：原文此处引用的本地图片 `image-20241201220400676.png` 未随仓库发布。
