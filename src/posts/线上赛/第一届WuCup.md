@@ -156,6 +156,3 @@ if __name__ == '__main__':
 解压img.zip后得到text.zip文件，这里最先想到直接爆破，但考虑到前几个密码的格式，爆破时间也不现实，就回头找docx里面是否还藏了东西，后来逐个检查文件内容，发现`/word/document.xml`内容有断断续续的密码，拼接后即是密码3：`WuCup{f848566c-3fb6-4bfd-805a-d9e102511784}`
 
 [![image-20241201220209452.png](https://img.sugarcanecat.cn/posts/online-contests/wucup-2024/012-image-20241201220209452.webp)](https://postimg.cc/G8m51wjc)
-
-最后解出text.txt内容：
-> 注：原文此处引用的本地图片 `image-20241201220400676.png` 未随仓库发布。
