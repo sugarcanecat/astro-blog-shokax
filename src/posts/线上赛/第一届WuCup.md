@@ -14,9 +14,9 @@ cover: cover.jpg
 
 题目提示了“输入密码即可使用蚁剑”，直接尝试蚁剑连接即可，然后在根目录下发现flag文件
 
-[![Web-Sgin2.png](https://i.postimg.cc/XYJH4nnk/Web-Sgin2.png)](https://postimg.cc/ppwYBbhm)
-[![Web-Sign1.png](https://i.postimg.cc/0NKVKZM6/Web-Sign1.png)](https://postimg.cc/Y4k6J6xk)
-[![Web-Sign.png](https://i.postimg.cc/HsW39T81/Web-Sign.png)](https://postimg.cc/5jGwxdms)
+[![Web-Sgin2.png](https://img.sugarcanecat.cn/posts/online-contests/wucup-2024/001-web-sgin2.webp)](https://postimg.cc/ppwYBbhm)
+[![Web-Sign1.png](https://img.sugarcanecat.cn/posts/online-contests/wucup-2024/002-web-sign1.webp)](https://postimg.cc/Y4k6J6xk)
+[![Web-Sign.png](https://img.sugarcanecat.cn/posts/online-contests/wucup-2024/003-web-sign.webp)](https://postimg.cc/5jGwxdms)
 
 ## Crypto
 
@@ -75,20 +75,20 @@ flag = rc4_decrypt(key, encrypted_flag)
 print("解密后的flag:", flag)
 ```
 
-[![image-20241201213143503.png](https://i.postimg.cc/D0S07WYK/image-20241201213143503.png)](https://postimg.cc/K3yxNY29)
+[![image-20241201213143503.png](https://img.sugarcanecat.cn/posts/online-contests/wucup-2024/004-image-20241201213143503.webp)](https://postimg.cc/K3yxNY29)
 ## MISC
 
 ### Sign
 
 签到题，直接丢到**“随波逐流”**一把梭，得到结果
 
-[![MISC-Sign.png](https://i.postimg.cc/fbQ95vqS/MISC-Sign.png)](https://postimg.cc/yDnx80H7)
+[![MISC-Sign.png](https://img.sugarcanecat.cn/posts/online-contests/wucup-2024/005-misc-sign.webp)](https://postimg.cc/yDnx80H7)
 
 ### 太极
 
 根据题目的几个提示，可以猜到是拼音有关，先查看页面给出的内容，转换一下字体，得到正确的中文内容
 
-[![2024-12-01-213614.png](https://i.postimg.cc/QdGCrdQR/2024-12-01-213614.png)](https://postimg.cc/mtjBYR6w)
+[![2024-12-01-213614.png](https://img.sugarcanecat.cn/posts/online-contests/wucup-2024/006-2024-12-01-213614.webp)](https://postimg.cc/mtjBYR6w)
 然后根据提示分析拼音提取的规律，不难发现是根据每个字符的位置按照“1、2、3、4、5”的顺序循环，这里需要注意的是不够的字符就重头循环，随后可以得到后面的字符内容
 
 完整的flag：`WuCup{tieny-lieig-sieau-bunig-jieay}`
@@ -97,9 +97,9 @@ print("解密后的flag:", flag)
 
 给了两个很大的文件，这里最先开始尝试了base64分别解码，有点问题，厨子还解不了，后面发现两段内容的格式差不多，尝试在flag1后拼接flag2的内容
 
-[![0.png](https://i.postimg.cc/tT2nqGqF/0.png)](https://postimg.cc/sQGgm8Z2)
+[![0.png](https://img.sugarcanecat.cn/posts/online-contests/wucup-2024/007-0.webp)](https://postimg.cc/sQGgm8Z2)
 
-这里知道厨子解不了这么大的后，想到编写脚本解base64，然后即是循环解base64，得到内容：[![1.png](https://i.postimg.cc/zD2H4NPr/1.png)](https://postimg.cc/6TRQGkXj)
+这里知道厨子解不了这么大的后，想到编写脚本解base64，然后即是循环解base64，得到内容：[![1.png](https://img.sugarcanecat.cn/posts/online-contests/wucup-2024/008-1.webp)](https://postimg.cc/6TRQGkXj)
 
 循环解base64脚本：
 
@@ -140,22 +140,22 @@ if __name__ == '__main__':
 ```
 
 将这段内容丢到**“随波逐流”**一把梭，即可得到flag：
-[![2.png](https://i.postimg.cc/ncs9JW6Q/2.png)](https://postimg.cc/9rhQPLXW)
+[![2.png](https://img.sugarcanecat.cn/posts/online-contests/wucup-2024/009-2.webp)](https://postimg.cc/9rhQPLXW)
 
 ### 原神启动！
 
 给了一个图片和一个压缩包，压缩包发现有密码，从图片入手，尝试后发现用**“Stegsolve”**工具查看Red plane 2下有密码1：`WuCup{7c16e21c-31c2-439e-a814-bba2ca54101a}`
 
-[![image-20241201215330710.png](https://i.postimg.cc/RFK9dc8h/image-20241201215330710.png)](https://postimg.cc/0MkL2J91)
+[![image-20241201215330710.png](https://img.sugarcanecat.cn/posts/online-contests/wucup-2024/010-image-20241201215330710.webp)](https://postimg.cc/0MkL2J91)
 解开压缩包后，发现是docx文件，docx文件可以直接改后缀为zip文件，解压。
 
 又发现一个img.zip文件，同样需要密码，同时在media目录下发现一张图片，能隐约看到字符，同样是**“Stegsolve”**工具查看Gray bits得到密码2：`WuCup{6bb9d97d-7169-434b-a7cf-0ee0b6fdfa30}`
 
-[![image-20241201220543031.png](https://i.postimg.cc/GmtCV0NZ/image-20241201220543031.png)](https://postimg.cc/vcJkxKGz)
+[![image-20241201220543031.png](https://img.sugarcanecat.cn/posts/online-contests/wucup-2024/011-image-20241201220543031.webp)](https://postimg.cc/vcJkxKGz)
 
 解压img.zip后得到text.zip文件，这里最先想到直接爆破，但考虑到前几个密码的格式，爆破时间也不现实，就回头找docx里面是否还藏了东西，后来逐个检查文件内容，发现`/word/document.xml`内容有断断续续的密码，拼接后即是密码3：`WuCup{f848566c-3fb6-4bfd-805a-d9e102511784}`
 
-[![image-20241201220209452.png](https://i.postimg.cc/zBCZKqbR/image-20241201220209452.png)](https://postimg.cc/G8m51wjc)
+[![image-20241201220209452.png](https://img.sugarcanecat.cn/posts/online-contests/wucup-2024/012-image-20241201220209452.webp)](https://postimg.cc/G8m51wjc)
 
 最后解出text.txt内容：
 > 注：原文此处引用的本地图片 `image-20241201220400676.png` 未随仓库发布。

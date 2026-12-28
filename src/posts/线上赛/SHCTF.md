@@ -32,18 +32,18 @@ hex_values = [0x1E, 0x87, ...]
 hex_string = ''.join(f'{x:02X}' for x in hex_values)
 print(hex_string)
 ```
-[![s01.png](https://i.postimg.cc/TwtwBBG6/s01.png)](https://postimg.cc/DJbnXj8j)
+[![s01.png](https://img.sugarcanecat.cn/posts/online-contests/shctf/001-s01.webp)](https://postimg.cc/DJbnXj8j)
 然后就是base64解码。但是这里需要注意的是厨子里面要把`移除输入中的非可用字符`这个选项关了，可以看到**PK**头出来了
-[![s02.png](https://i.postimg.cc/V6WGwBH1/s02.png)](https://postimg.cc/xJqyyH2F)
+[![s02.png](https://img.sugarcanecat.cn/posts/online-contests/shctf/002-s02.webp)](https://postimg.cc/xJqyyH2F)
 然后就是提取并保存为ZIP文件，不过这里需要注意的是，如果删除不好，可能删多了前后，那就先保存出去，**010Editor**打开，修改十六进制（因为本人相较而言还是熟悉ZIP的十六进制格式的...）
 直接爆破⽆果，直接上⼤字典**rockyou.txt**，爆出来了。
-[![s03.png](https://i.postimg.cc/L6czygNV/s03.png)](https://postimg.cc/F7xdzztf)
+[![s03.png](https://img.sugarcanecat.cn/posts/online-contests/shctf/003-s03.webp)](https://postimg.cc/F7xdzztf)
 
 ## 有WiFi⼲嘛不⽤呢？
 破解 wifi 密码，拿到的⽂件夹 may ⾥⾯是密码字典，⽤ aircrack-ng 直接爆就好了。
 可能需要注意的就是字典提取的时候需要去除[]。
 
-[![s04.png](https://i.postimg.cc/NjQPNnND/s04.png)](https://postimg.cc/xcFR86VN)
+[![s04.png](https://img.sugarcanecat.cn/posts/online-contests/shctf/004-s04.webp)](https://postimg.cc/xcFR86VN)
 `aircrack-ng file -w output`
 
 ## Rasterizing Traffic
