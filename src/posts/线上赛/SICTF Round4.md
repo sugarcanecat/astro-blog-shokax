@@ -10,7 +10,7 @@ cover: cover.jpg
 
 # MISC
 这次的MISC是真的佩服Aura佬的题目，给跪了，orz
-[![81-BAFF6-BBBD09424-BEAC9-CEE5258-AEE8.jpg](https://img.sugarcanecat.cn/posts/online-contests/sictf-round4/001-81-baff6-bbbd09424-beac9-cee5258-aee8.webp)](https://postimg.cc/FkhzV2hT)
+![81-BAFF6-BBBD09424-BEAC9-CEE5258-AEE8.jpg](https://img.sugarcanecat.cn/posts/online-contests/sictf-round4/001-81-baff6-bbbd09424-beac9-cee5258-aee8.webp)
 
 ## 派森
 题目：
@@ -30,18 +30,18 @@ cover: cover.jpg
 ```
 
 用大G老师读取一下（可能有点问题）：
-[![7-A76-A7025880-F1-E51705-BD8549-A154-C8.png](https://img.sugarcanecat.cn/posts/online-contests/sictf-round4/002-7-a76-a7025880-f1-e51705-bd8549-a154-c8.webp)](https://postimg.cc/8JxSmR8Z)
-[![4732-D9-BEC2-BCD864-E56420-B79-DC3943-C.png](https://img.sugarcanecat.cn/posts/online-contests/sictf-round4/003-4732-d9-bec2-bcd864-e56420-b79-dc3943-c.webp)](https://postimg.cc/zbyNhdQL)
+![7-A76-A7025880-F1-E51705-BD8549-A154-C8.png](https://img.sugarcanecat.cn/posts/online-contests/sictf-round4/002-7-a76-a7025880-f1-e51705-bd8549-a154-c8.webp)
+![4732-D9-BEC2-BCD864-E56420-B79-DC3943-C.png](https://img.sugarcanecat.cn/posts/online-contests/sictf-round4/003-4732-d9-bec2-bcd864-e56420-b79-dc3943-c.webp)
 
 ## 模型的秘密
 给了字典，直接字典爆破压缩包即可
-[![QQ20241104-164447.png](https://img.sugarcanecat.cn/posts/online-contests/sictf-round4/004-qq20241104-164447.webp)](https://postimg.cc/nXfwYdXs)
+![QQ20241104-164447.png](https://img.sugarcanecat.cn/posts/online-contests/sictf-round4/004-qq20241104-164447.webp)
 
 里面的文件是`model.blend`,这里还特意下了一个Blender来打开，不过文件头有问题，直接拖到Blender无法打开，需要修改文件头，这里不知道`blend文件`的文件头可以随便保存一个blend文件查看即可。
-[![QQ20241104-165246.png](https://img.sugarcanecat.cn/posts/online-contests/sictf-round4/005-qq20241104-165246.webp)](https://postimg.cc/Lh1sJXLH)
-[![QQ20241104-165545.png](https://img.sugarcanecat.cn/posts/online-contests/sictf-round4/006-qq20241104-165545.webp)](https://postimg.cc/67Z9yb4M)
+![QQ20241104-165246.png](https://img.sugarcanecat.cn/posts/online-contests/sictf-round4/005-qq20241104-165246.webp)
+![QQ20241104-165545.png](https://img.sugarcanecat.cn/posts/online-contests/sictf-round4/006-qq20241104-165545.webp)
 可以看到文件头要修改为`42 4C 45 4E 44 45 52`,后面即可用Blender正常打开
-[![QQ20241104-165853.png](https://img.sugarcanecat.cn/posts/online-contests/sictf-round4/007-qq20241104-165853.webp)](https://postimg.cc/sM7j20hw)
+![QQ20241104-165853.png](https://img.sugarcanecat.cn/posts/online-contests/sictf-round4/007-qq20241104-165853.webp)
 
 ## Picture
 给的文件是 1个代码+2个图片.两个图片就是代码运行的结果，这就是个逆推Crypto题，丢给大G老师写一个逆推脚本即可
@@ -76,13 +76,13 @@ reconstruct_flag('flag1.png', 'flag2.png', 'restored_flag.png')
 ```
 
 得到的图片是一个空白图片，第一反应就是**Stegsolve.jar**打开查看各通道
-[![QQ20241104-171046.png](https://img.sugarcanecat.cn/posts/online-contests/sictf-round4/008-qq20241104-171046.webp)](https://postimg.cc/t7F7JJGh)
+![QQ20241104-171046.png](https://img.sugarcanecat.cn/posts/online-contests/sictf-round4/008-qq20241104-171046.webp)
 
 ## 外星信号 Ultra
 这一题真是被Aura折服了，套了好几层，尤其是第一个不同设备查看图片是真的抽象...
 
 压缩包里面给了3个东西，给的图片有代码，丢给大G老师说是将wav文件生成data，让大G写了逆推代码，不过少了关键`seed`，跑不出来，从图片本身下手了。
-[![QQ20241106-090046.png](https://img.sugarcanecat.cn/posts/online-contests/sictf-round4/009-qq20241106-090046.webp)](https://postimg.cc/ns3fGgmH)
+![QQ20241106-090046.png](https://img.sugarcanecat.cn/posts/online-contests/sictf-round4/009-qq20241106-090046.webp)
 这个`Apple Devices may see this picture differently`是真的抽象，直接搜索发现几个文章可以看出来是个什么事。
 
 [事件介绍](https://www.bleepingcomputer.com/news/technology/this-image-looks-very-different-on-apple-devices-see-for-yourself/)
@@ -187,8 +187,8 @@ if __name__ == "__main__":
 
 ```
 这里放出两张图片的对比：
-[![apple-output.png](https://img.sugarcanecat.cn/posts/online-contests/sictf-round4/010-apple-output.webp)](https://postimg.cc/Fk9PCHX8)
-[![world-output.png](https://img.sugarcanecat.cn/posts/online-contests/sictf-round4/011-world-output.webp)](https://postimg.cc/bd8Fw3Sg)
+![apple-output.png](https://img.sugarcanecat.cn/posts/online-contests/sictf-round4/010-apple-output.webp)
+![world-output.png](https://img.sugarcanecat.cn/posts/online-contests/sictf-round4/011-world-output.webp)
 可以发现多了一个`random seed（496534891）`，这也是逆推回去的关键。
 ```
 import random
@@ -253,9 +253,9 @@ if __name__ == "__main__":
 
 ```
 还原成功的**deepsea_restored.wav**是可以正常播放的一段音乐，到这里才解决第一步吧...还原后的wav里还藏着东西，先拖到`DeepSound`里面分离一下，发现还有一段音频
-[![QQ20241106-092112.png](https://img.sugarcanecat.cn/posts/online-contests/sictf-round4/012-qq20241106-092112.webp)](https://postimg.cc/QF4rpv1j)
+![QQ20241106-092112.png](https://img.sugarcanecat.cn/posts/online-contests/sictf-round4/012-qq20241106-092112.webp)
 分离出来的sese.wav以为是摩斯，哪知道解不出来，后来想到题目是外星信号，就回忆了之前BaseCTF的一题是**无线电解密**，搜了相关文章——[SSTV音频转图片](https://blog.csdn.net/orchid_sea/article/details/138075312)，跟着步骤来解出了密码
-[![1.png](https://img.sugarcanecat.cn/posts/online-contests/sictf-round4/013-1.webp)](https://postimg.cc/fVw93Sj6)
+![1.png](https://img.sugarcanecat.cn/posts/online-contests/sictf-round4/013-1.webp)
 得到的密码 `9982443531668` ，解开压缩包得到一个`base(pow(2,11))`，这里也是上次0xGame的题目，`pow(2,11)=2048`，也就是base2048解码（[base2048解码网站](https://nerdmosis.com/tools/encode-and-decode-base2048)）。
-[![QQ20241106-093026.png](https://img.sugarcanecat.cn/posts/online-contests/sictf-round4/014-qq20241106-093026.webp)](https://postimg.cc/PCxqsWMr)
+![QQ20241106-093026.png](https://img.sugarcanecat.cn/posts/online-contests/sictf-round4/014-qq20241106-093026.webp)
 

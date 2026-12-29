@@ -23,7 +23,7 @@ https://lab.magiconch.com/xzk/
 
 拿PS,PPT，图⽚编辑等等⼯具都⾏，其实把图⽚压扁就差不多能看出来啦
 
-[![try-another-way-to-see.png](https://img.sugarcanecat.cn/posts/hgame/hgame2024-week1/001-try-another-way-to-see.webp)](https://postimg.cc/PPRbq1Yn)
+![try-another-way-to-see.png](https://img.sugarcanecat.cn/posts/hgame/hgame2024-week1/001-try-another-way-to-see.webp)
 
 
 
@@ -63,11 +63,11 @@ Linux下使用方法：
 6. 到了回收伏笔的时候了，题目是我们可爱的希儿小姐，那么就应该想到希尔解密。
 这里用zsteg查看LSB的时候已经出现了希尔解密要用到的矩阵密钥，这下真游戏结束了。
 
-[![QQ-20240216203914.png](https://img.sugarcanecat.cn/posts/hgame/hgame2024-week1/002-qq-20240216203914.webp)](https://postimg.cc/TLmK9WHF)
+![QQ-20240216203914.png](https://img.sugarcanecat.cn/posts/hgame/hgame2024-week1/002-qq-20240216203914.webp)
 
 不过官方wp给的是修复图片的宽高来看到可爱的希儿小姐，然后拖到stegsolve里面去看LSB。
 
-[![xier.png](https://img.sugarcanecat.cn/posts/hgame/hgame2024-week1/003-xier.webp)](https://postimg.cc/XpngrVr4)
+![xier.png](https://img.sugarcanecat.cn/posts/hgame/hgame2024-week1/003-xier.webp)
 
 ## 来自星尘
 一个即将发售的游戏的主角薇^3带来了一条消息。这段消息隐藏在加密的图片里
@@ -76,7 +76,7 @@ Linux下使用方法：
 
 这一题出题人二刺猿浓度还挺高的哈~刚宣布公测就拿来出题了，不过这提示给了和没给一样...
 
-[![secret.jpg](https://img.sugarcanecat.cn/posts/hgame/hgame2024-week1/004-secret.webp)](https://postimg.cc/YLfYHvBv)
+![secret.jpg](https://img.sugarcanecat.cn/posts/hgame/hgame2024-week1/004-secret.webp)
 1. 先拿工具试了一通没搞出什么名堂，JPG图片嘛，后来搜索引擎又搜烂了找到个工具——stegdetect
 
    使用方法：
@@ -87,7 +87,7 @@ Linux下使用方法：
 
    
 
-[![QQ-20240219132025.png](https://img.sugarcanecat.cn/posts/hgame/hgame2024-week1/005-qq-20240219132025.webp)](https://postimg.cc/bG4L3SRb)
+![QQ-20240219132025.png](https://img.sugarcanecat.cn/posts/hgame/hgame2024-week1/005-qq-20240219132025.webp)
 
 2. 发现是jphide加密(这里的 * 表示概率程度，很有可能是这种加密，但也有可能不是的意思)
 
@@ -97,7 +97,7 @@ Linux下使用方法：
     .\stegbreak -r rules.ini -f password.txt -r p hide.jpg
 
 
-[![QQ-20240219133158.png](https://img.sugarcanecat.cn/posts/hgame/hgame2024-week1/006-qq-20240219133158.webp)](https://postimg.cc/S2k5Wt73)
+![QQ-20240219133158.png](https://img.sugarcanecat.cn/posts/hgame/hgame2024-week1/006-qq-20240219133158.webp)
 
 
 4. 这里我不知道为什么没有爆破出来，因为密码就是123456
@@ -108,7 +108,7 @@ Linux下使用方法：
 
    压缩包是直接出现在所打开终端的位置，里面有一张图片。
 
-      [![exa.png](https://img.sugarcanecat.cn/posts/hgame/hgame2024-week1/007-exa.webp)](https://postimg.cc/dk7trCXy)
+      ![exa.png](https://img.sugarcanecat.cn/posts/hgame/hgame2024-week1/007-exa.webp)
 
    看到这图片我也是麻了，🐎玩意儿啊...还好之前关注了一下这个游戏，知道明日方舟那边的尿性，结合出题人提示是官方的游戏语言，就去游戏官网找。
 

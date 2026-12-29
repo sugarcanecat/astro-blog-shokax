@@ -14,7 +14,7 @@ cover: cover.jpg
 ## Round 1
 ###  乌⻳⼦啦
 拿到⼀串base64的编码,观察发现这是⼀个图⽚转base64的操作，cyberchef转成图⽚
-[![QQ20241106-093641.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/001-qq20241106-093641.webp)](https://postimg.cc/qhLRHjWq)
+![QQ20241106-093641.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/001-qq20241106-093641.webp)
 然后可以得到⼀张全都是01的图⽚，我们⽤ocr将它识别出来。
 
 因为只有01所以ocr的准确率⽐较⾼，由于图⽚较⻓可考虑分10段ocr识别。
@@ -43,7 +43,7 @@ pic.save("flag.png")
 
 ### hide_png
 打开图⽚可以看到，图⽚隐隐约约有⼀个内嵌的图⽚
-[![QQ20241106-093847.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/002-qq20241106-093847.webp)](https://postimg.cc/SnCmpgM4)
+![QQ20241106-093847.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/002-qq20241106-093847.webp)
 但是看不出具体是什么，放⼤查看像素的关系，可以发现这样⼀个式⼦【从左上⻆第⼀个点算作(0,0)，其位置为(15,64)，最终可得到对应位置的式⼦ (i+5)*3,(j+4)*16】
 
 需要再统计⼀下，内嵌的这个图⽚的⻓宽像素各有多少【最右下⻆为 (1968,1312) 对应i j 为 651,78 所以共652x79个】，然后编写脚本来读取各个点的像素。
@@ -81,17 +81,17 @@ if __name__ == '__main__':
 
 明⽂爆破可能会出现跑很久，然后说没找到⼝令，但实际上停⽌后就可以直接另存为
 解密后的压缩包了。
-[![QQ20241106-094222.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/003-qq20241106-094222.webp)](https://postimg.cc/bGVCVhww)
+![QQ20241106-094222.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/003-qq20241106-094222.webp)
 然后下⼀个知识点是word⽂件实际上可以看作是zip⽂件，改个后缀，查看⼀下media
 ⽂件夹 ⾥⾯就有flag的图⽚了。
-[![QQ20241106-094341.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/004-qq20241106-094341.webp)](https://postimg.cc/4Yqwp1LY)
+![QQ20241106-094341.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/004-qq20241106-094341.webp)
 
 ###  pngorzip
 这题的主要思路是lsb图⽚隐写，需要借助到stegsolve⼯具来查看隐写
-[![QQ20241106-094526.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/005-qq20241106-094526.webp)](https://postimg.cc/ZC0rjdyp)
+![QQ20241106-094526.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/005-qq20241106-094526.webp)
 直接查看RGB三通道的lsb，可以发现存在⼀个PK头，应该是个压缩包，给他save bin
 出来。但是压缩包有密码，查看到压缩包的描述有⼀个hint。
-[![QQ20241106-094600.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/006-qq20241106-094600.webp)](https://postimg.cc/5jKzH2k0)
+![QQ20241106-094600.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/006-qq20241106-094600.webp)
 考虑到可能是掩码爆破，使⽤**ARCHPR**的掩码爆破就可以解密出压缩包密码了`114514giao`，查看txt得到flag： **YLCTF{d359d6e4-740a-49cf-83eb-5b0308f09c8c}**
 
 ###  whatmusic
@@ -149,7 +149,7 @@ if __name__ == "__main__":
     print(f"Image flipped and saved to {output_image_path}")
 ```
 这样就得到了压缩包的密码 `&*asdsaxc141123123xcoaa#`
-[![QQ20241106-095326.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/007-qq20241106-095326.webp)](https://postimg.cc/877g1tfc)
+![QQ20241106-095326.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/007-qq20241106-095326.webp)
 打开压缩包后，还是把flag拖进010中，根据hint1的提示，看到lyra字眼，这是 [google 的⼀个压缩⾳频的项⽬](https://github.com/google/lyra)。
 
 有相关脚本，kali里面可以解，然后利⽤以下命令进⾏解密即可。
@@ -253,14 +253,14 @@ with open("flag_watermark_output.png", "wb") as f:
         print(f"{len(hex_string)}")
 ```
 接着把所有数据给提取出来，得到下⾯⼏个⽂件。
-[![QQ20241106-100507.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/008-qq20241106-100507.webp)](https://postimg.cc/c6MNgchM)
+![QQ20241106-100507.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/008-qq20241106-100507.webp)
 hint内容为宽零隐写，告知盲⽔印的种⼦为 `114514`
-[![QQ20241106-100600.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/009-qq20241106-100600.webp)](https://postimg.cc/8sshsyNx)
+![QQ20241106-100600.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/009-qq20241106-100600.webp)
 得知seed后，去解⼀下盲⽔印即可,羊驼也行。
 
 `python3 bwmforpy3.py decode flag_output.png flag_watermark_output.png flag.png --seed 114514`
 
-[![QQ20241106-100717.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/010-qq20241106-100717.webp)](https://postimg.cc/yg2WDyTz)
+![QQ20241106-100717.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/010-qq20241106-100717.webp)
 
 ## Round 2
 ### 滴答滴
@@ -303,23 +303,23 @@ print(f"解码后的ASCII字符串: {ascii_str}")
 
 ### 听~
 下载题⽬附件发现为 `wav` ⽂件，猜测考点为 wav 隐写，通过 audacity 观察波形、频谱并没有发现其它内容。考虑利⽤ `DeepSound` 进⾏解压,发现⼀个压缩包，结果如下：
-[![QQ20241106-101229.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/011-qq20241106-101229.webp)](https://postimg.cc/JGWsNKjT)
+![QQ20241106-101229.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/011-qq20241106-101229.webp)
 该压缩包存在加密,通过爆破得到压缩包⼝令，如下图：
-[![QQ20241106-101315.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/012-qq20241106-101315.webp)](https://postimg.cc/fSb06fv4)
+![QQ20241106-101315.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/012-qq20241106-101315.webp)
 解压发现存在⼀张图⽚，发现为 png 图⽚，利⽤ `StegSolve` 进⾏分析，发现存在以下信息：
-[![QQ20241106-101356.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/013-qq20241106-101356.webp)](https://postimg.cc/H8CTMYV6)
+![QQ20241106-101356.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/013-qq20241106-101356.webp)
 判断为lsb隐写，那么利⽤ `data extract` 功能，选取如下：
-[![QQ20241106-101432.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/014-qq20241106-101432.webp)](https://postimg.cc/3dfJSH6x)
+![QQ20241106-101432.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/014-qq20241106-101432.webp)
 
 ### Trace
 通过 `010editor` 打开附件 发现结尾为**base64**编码的数据，复制后进⾏解码
-[![QQ20241106-101634.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/015-qq20241106-101634.webp)](https://postimg.cc/MvqQ2xd0)
+![QQ20241106-101634.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/015-qq20241106-101634.webp)
 复制解码后发现为**rar**压缩包
-[![QQ20241106-101745.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/016-qq20241106-101745.webp)](https://postimg.cc/zLZL7rbR)
+![QQ20241106-101745.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/016-qq20241106-101745.webp)
 通过 `rar2john` 获取hash值后，利⽤ hashcat 进⾏解密，如下图：
-[![QQ20241106-101836.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/017-qq20241106-101836.webp)](https://postimg.cc/hzKXF10D)
+![QQ20241106-101836.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/017-qq20241106-101836.webp)
 根据题⽬提示密码为**6位**爆破得到如下结果：
-[![QQ20241106-101926.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/018-qq20241106-101926.webp)](https://postimg.cc/s16v8SGz)
+![QQ20241106-101926.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/018-qq20241106-101926.webp)
 解压压缩包，得到⼀张图⽚，观察图⽚内容发现该形式类似于猫脸变换，利⽤脚本:
 ```
 def arnold_encode(image, shuffle_times=10, a=1, b=1, mode='1'):
@@ -457,9 +457,9 @@ io.interactive()
 
 ### LiteOS
 开局⼀个**wav**，**DeepSound**隐写
-[![QQ20241113-095647.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/019-qq20241113-095647.webp)](https://postimg.cc/KKRYSG2m)
+![QQ20241113-095647.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/019-qq20241113-095647.webp)
 将所有数据⽂件提取出来
-[![QQ20241113-095733.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/020-qq20241113-095733.webp)](https://postimg.cc/dL6QhkQq)
+![QQ20241113-095733.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/020-qq20241113-095733.webp)
 secret为⼀个pdu⽂件，需要编写7⽐特位解码程序
 ```
 codes = '''84d184584c1a4587118b084c1b3987118b084c1bb587118b084
@@ -511,9 +511,9 @@ for code in codes.split('\n'):
 
 ```
 脚本解密完后得到的是⼀个⼆进制⽂件，另存为 os.bin
-[![QQ20241113-095932.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/021-qq20241113-095932.webp)](https://postimg.cc/yD5DNgnD)
+![QQ20241113-095932.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/021-qq20241113-095932.webp)
 qemu搭配gdb起个远程调试
-[![QQ20241113-100016.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/022-qq20241113-100016.webp)](https://postimg.cc/hJWKw9p1)
+![QQ20241113-100016.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/022-qq20241113-100016.webp)
 下断点到 0x7c00，接着反汇编
 ```
 (gdb) break *0x7c00
@@ -525,12 +525,12 @@ Breakpoint 1，0x00007c00 in ?? ()
 (gdb) disassemble 0x7c00, 0x9d00
 ```
 查看寄存器
-[![QQ20241113-100239.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/023-qq20241113-100239.webp)](https://postimg.cc/8FDqMwZ9)
+![QQ20241113-100239.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/023-qq20241113-100239.webp)
 发现0x8000地址开始有数据，提取出来
 
 `x/10bx 0x8000`
 
-[![QQ20241113-100346.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/024-qq20241113-100346.webp)](https://postimg.cc/Hcnv9NXZ)
+![QQ20241113-100346.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/024-qq20241113-100346.webp)
 得到
 ```
 4B F6 AF E8 D4 82 2A 74 6D DB 93 FE BC 27 96 51
@@ -538,7 +538,7 @@ Breakpoint 1，0x00007c00 in ?? ()
 E8 02 D2 D7 37 8E DB 7B 7E 4B F9 86 CE 4A E0 90
 ```
 接着IDA打开main程序，将⾥边的key提取出来
-[![QQ20241113-100831.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/025-qq20241113-100831.webp)](https://postimg.cc/xcv5MQBj)
+![QQ20241113-100831.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/025-qq20241113-100831.webp)
 编写脚本解密AES即可
 ```
 from Crypto.Cipher import AES
@@ -558,7 +558,7 @@ print(flag)
 
 ### Tinted
 附件提供了⼀张图⽚，上⾯有很多标有颜⾊的⼩点，根据上⾯的颜⾊，猜测可能是关于⾊彩代码的隐写，根据这个思路利⽤取⾊器。
-[![QQ20241113-101102.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/026-qq20241113-101102.webp)](https://postimg.cc/gxcVhZv4)
+![QQ20241113-101102.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/026-qq20241113-101102.webp)
 由于上⾯是随机颜⾊，获取完成之后，结果如下：
 ```
 #040067,#ff0065,#ff0072,#040049,#ff3c66,#ff004a,#ff3c6a,#ff3c42,#ff3c52,
@@ -590,13 +590,13 @@ print(binascii.unhexlify(res))
 `gerIfJjBRZf1RgbtRLR9TdJuRcuuStWuQgJtiZW9TgJzTdRvTLiuRtbqpb55`
 
 判断以上为某⼀种编码类型，经过fuzz测试可以得到为 base64 换表且为 CyberChef的默认表。
-[![QQ20241113-102106.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/027-qq20241113-102106.webp)](https://postimg.cc/fVhwqcHj)
+![QQ20241113-102106.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/027-qq20241113-102106.webp)
 
 ### figure
 提供了⼀个⽂件，打开发现⾥⾯就是⼀⼤堆数据，如下图：
-[![QQ20241113-102214.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/028-qq20241113-102214.webp)](https://postimg.cc/Rq64MsyL)
+![QQ20241113-102214.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/028-qq20241113-102214.webp)
 观察最后⾯的数据，发现存在类似于 png ⽂件头的格式，对该数据进⾏反转，并写⼊到⽂件中保存为 png ，发现为⼀张折线图：
-[![QQ20241113-102250.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/029-qq20241113-102250.webp)](https://postimg.cc/rK5T4d8d)
+![QQ20241113-102250.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/029-qq20241113-102250.webp)
 图中标注了点的坐标与序号，对其进⾏摘抄，发现如下：
 ```  
 [(52, 50), (83, 115), (102, 120), (82, 68), (121, 86), (76, 122), (106, 77), 
@@ -610,19 +610,19 @@ print(binascii.unhexlify(res))
 `4SfRyLjpEJfjiwNeGBwW1s7qrtoDXdHkmUhUQYm3efZ8LYTgMYAGBR19pxjGxkTicjTMzVDxs2`
 
 对上述的字符串在进⾏分析，发现为栅栏加密（hint2）：
-[![QQ20241113-102516.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/030-qq20241113-102516.webp)](https://postimg.cc/7fncDSHN)
+![QQ20241113-102516.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/030-qq20241113-102516.webp)
 在进⾏以下解密得到flag:
-[![QQ20241113-102601.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/031-qq20241113-102601.webp)](https://postimg.cc/vgnqKV2f)
+![QQ20241113-102601.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/031-qq20241113-102601.webp)
 
 ### CheckImg
 开局⼀张图，仔细查看发现 Red plane 0 通道有明显隐写。
-[![QQ20241113-103914.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/032-qq20241113-103914.webp)](https://postimg.cc/4HkfCpfg)
+![QQ20241113-103914.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/032-qq20241113-103914.webp)
 Green plane 0给了提示，注意细节
-[![QQ20241113-105527.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/033-qq20241113-105527.webp)](https://postimg.cc/wtFzfnPD)
+![QQ20241113-105527.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/033-qq20241113-105527.webp)
 先把 Red plane 0 通道的数据给提取出来
-[![QQ20241113-105844.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/034-qq20241113-105844.webp)](https://postimg.cc/yJ8tdxQS)
+![QQ20241113-105844.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/034-qq20241113-105844.webp)
 检查隐写的数据，发现是以俩位俩位的转
-[![QQ20241113-110108.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/035-qq20241113-110108.webp)](https://postimg.cc/BLxTfcT5)
+![QQ20241113-110108.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/035-qq20241113-110108.webp)
 写个脚本反转⼀下:
 ``` 
 def reverse_string(s):
@@ -635,9 +635,9 @@ data = f.read().decode('utf-8')
 print(reverse_string(data))
 ```
 导入到010恢复成png，得到另⼀张图⽚
-[![QQ20241113-110258.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/036-qq20241113-110258.webp)](https://postimg.cc/SnJtF3JW)
+![QQ20241113-110258.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/036-qq20241113-110258.webp)
 很明显可以看出图⽚对IDAT块进⾏了隐写，使⽤**zsteg**查看图⽚隐写的数据，得到DNA编码
-[![QQ20241113-110729.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/037-qq20241113-110729.webp)](https://postimg.cc/fkRcrX3d)
+![QQ20241113-110729.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/037-qq20241113-110729.webp)
 ```
 import sys
 bin_dna = {'00':'A','10':'C','01':'G','11':'T'}
@@ -683,7 +683,7 @@ NJZJFIQKNIZLDINKHJQ2FSQKWJVBUSTSIKFLVMSKFKNFEGVZVKVGEMSJWJMZDMVSTJNDUQQSGI5KEYN
 USLKFDFMRKGJFMDITR5`
 
 接下来就是编码套娃，按下⾯顺序解即可(base32-rot13-base32-base85-base58-base62)
-[![QQ20241113-111122.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/038-qq20241113-111122.webp)](https://postimg.cc/rDVM18Zq)
+![QQ20241113-111122.png](https://img.sugarcanecat.cn/posts/online-contests/ylctf2024/038-qq20241113-111122.webp)
 
 
 
