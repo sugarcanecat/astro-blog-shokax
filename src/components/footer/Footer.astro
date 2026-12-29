@@ -134,6 +134,27 @@ const iconColor = sanitizeThemeColor(
         )
       }
 
+      <!-- Visit Statistics (vercount) -->
+      <div class="visit-stats block my-2">
+        <span class="post-meta-item-icon mr-0 inline">
+          <div class="i-ri-eye-line inline-block align-text-bottom text-1rem" />
+        </span>
+        <span>总访问</span>
+        <span id="vercount_container_site_pv" class="mx-1" style="display: none">
+          <span id="vercount_value_site_pv">0</span>
+          <span>次</span>
+        </span>
+        <span class="post-meta-divider mx-2"> | </span>
+        <span class="post-meta-item-icon mr-0 inline">
+          <div class="i-ri-user-3-line inline-block align-text-bottom text-1rem" />
+        </span>
+        <span>访客</span>
+        <span id="vercount_container_site_uv" class="mx-1" style="display: none">
+          <span id="vercount_value_site_uv">0</span>
+          <span>人</span>
+        </span>
+      </div>
+
       <!-- ICP Section -->
       {
         config.icp?.enable && (
