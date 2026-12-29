@@ -150,7 +150,7 @@ export default defineConfig({
   },
   friends: {
     title: "友链",
-    description: "朋友们的小站，欢迎来逛逛。",
+    description: "这里暂时还没有收录友链，但很欢迎志同道合的朋友来交换小站。",
     comments: false,
     links: [],
   },

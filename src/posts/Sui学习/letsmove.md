@@ -1,5 +1,6 @@
 ---
 title: "letsmove-task1"
+description: "记录《letsmove》Sui Move 入门任务的学习笔记，从前置资料、Sui CLI 基础命令到网络、地址及合约编译、发布与调用的流程整理。"
 date: 2024-07-13
 categories:
   - Sui学习

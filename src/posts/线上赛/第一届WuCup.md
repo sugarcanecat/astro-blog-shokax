@@ -1,5 +1,6 @@
 ---
 title: "第一届WuCup"
+description: "第一届“吾杯”网络安全技能大赛题解，涵盖 Web 蚁剑连接、Crypto RC4 解密，以及 Misc 中的图片隐写、Base64 循环解码与 DOCX 取证等题目。"
 date: 2024-12-01
 categories:
   - 线上赛

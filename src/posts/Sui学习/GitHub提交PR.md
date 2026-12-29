@@ -1,5 +1,6 @@
 ---
 title: "GitHub提交PR"
+description: "一份面向新手的 GitHub Pull Request 实操笔记：从安装 Git、fork 仓库、克隆到本地，到创建分支、提交并推送 PR。"
 date: 2024-07-14
 categories:
   - Sui学习

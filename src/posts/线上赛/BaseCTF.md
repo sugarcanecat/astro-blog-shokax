@@ -1,6 +1,7 @@
 ---
 title: "BaseCTF"
-date: 2024-08-15
+description: "整理 BaseCTF 2024 部分 Misc 题目的官方解法，涉及文件与图片隐写、压缩包分离、隐藏文本及 AI 题等多道题目的做法。"
+date: 2024-09-15
 categories:
   - 线上赛
 tags:

@@ -1,5 +1,6 @@
 ---
 title: "hgame比赛-week2"
+description: "hgame 2024 第二周 Misc 题解笔记，整理了流量分析、Word 盲水印、音频频谱与二维码等题目的解法。"
 date: 2024-02-14
 categories:
   - hgame比赛

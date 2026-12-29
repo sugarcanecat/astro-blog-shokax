@@ -52,7 +52,16 @@ const friendsJson = JSON.stringify(friendsSnippet, null, 2);
     </section>
     <section class="friend-section friend-links-section">
       <h3>友链列表</h3>
-      <FriendLinks links={friendLinks} />
+      {
+        friendLinks.length > 0 ? (
+          <FriendLinks links={friendLinks} />
+        ) : (
+          <div class="friend-empty">
+            <p>这里暂时还是空空的，正在等第一位朋友。</p>
+            <p>欢迎带着你的小站来交换友链，一起把互联网的一角变得更热闹～</p>
+          </div>
+        )
+      }
     </section>
     {
       friendsConfig?.comments && (
@@ -137,6 +146,25 @@ const friendsJson = JSON.stringify(friendsSnippet, null, 2);
 
   .friend-links-section h3 {
     margin: 0 0 0.75rem;
+    color: var(--grey-7);
+  }
+
+  .friend-empty {
+    padding: 1.5rem 1.25rem;
+    border-radius: 0.75rem;
+    border: 1px dashed var(--grey-3);
+    background: linear-gradient(135deg, var(--grey-0), var(--grey-1));
+    color: var(--grey-6);
+    text-align: center;
+    line-height: 1.8;
+  }
+
+  .friend-empty p {
+    margin: 0;
+  }
+
+  .friend-empty p + p {
+    margin-top: 0.35rem;
     color: var(--grey-7);
   }
 

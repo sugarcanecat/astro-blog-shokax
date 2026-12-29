@@ -1,5 +1,6 @@
 ---
 title: "YLCTF2024"
+description: "2024 YLCTF Misc 方向 WP 整理（搬运官方题解），覆盖 Round 1 到 Round 3 的图片、音频、流量取证与隐写等多道题目。"
 date: 2024-10-25
 categories:
   - 线上赛

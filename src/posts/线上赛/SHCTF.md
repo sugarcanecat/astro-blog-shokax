@@ -1,5 +1,6 @@
 ---
 title: "SHCTF"
+description: "SHCTF 2024 Misc 题解，记录 Windows Defender 隔离区取证与 RC4 解密、WiFi 握手包爆破及流量光栅化等题目的解题过程。"
 date: 2024-10-30
 categories:
   - 线上赛

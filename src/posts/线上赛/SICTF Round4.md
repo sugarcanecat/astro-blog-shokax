@@ -1,5 +1,6 @@
 ---
 title: "SICTF Round4"
+description: "SICTF Round 4 Misc 题解记录，整理“派森”代码还原、模型秘密字典爆破、图片与“外星信号 Ultra”等题目的思路。"
 date: 2024-11-03
 categories:
   - 线上赛

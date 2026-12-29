@@ -1,5 +1,6 @@
 ---
 title: "hgame比赛-week1"
+description: "记录 hgame 2024 第一周 Misc 的做题过程，包括 SignIn 的图像变换、希儿希儿的 LSB 隐写与《来自星尘》等题目的思路。"
 date: 2024-02-05
 categories:
   - hgame比赛
