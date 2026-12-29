@@ -30,8 +30,8 @@ export default defineConfig({
     }),
     articleStatistics(),
     siteUptime({
-      // 旧 Hexo 站页脚记录的最早年份为 2022；旧记录只有年份，暂按 2022-01-01 起算。
-      siteCreatedAt: "2022-01-01T00:00:00+08:00",
+      // 建站日期按 2023-09-01 起算。
+      siteCreatedAt: "2023-09-01T00:00:00+08:00",
       prefixText: "本站已陪伴大家",
     }),
     vercount(),
